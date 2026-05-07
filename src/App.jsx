@@ -116,8 +116,8 @@ export default function App() {
         {book && chapter && (
           <>
             <section className="title-block">
-              <h1 className="book-title">{book.title}</h1>
-              <p className="book-author">{book.author}</p>
+              <h1 className="book-title">{renderRuby(book.title, lang === 'ja' && showFurigana)}</h1>
+              <p className="book-author">{renderRuby(book.author, lang === 'ja' && showFurigana)}</p>
               {!isMother && (
                 <p className="method-note">
                   Reading with the <em>Ilya Frank</em> method —
@@ -141,7 +141,7 @@ export default function App() {
                   aria-haspopup="listbox"
                   aria-expanded={navOpen}
                 >
-                  Chapter {chapter.title}
+                  Chapter {renderRuby(chapter.title, lang === 'ja' && showFurigana)}
                   <span className="chapter-counter">
                     {chapterIdx + 1} / {totalChapters}
                   </span>
@@ -165,7 +165,7 @@ export default function App() {
                           aria-selected={i === chapterIdx}
                         >
                           <span className="chapter-list-num">{i + 1}.</span>
-                          <span className="chapter-list-title">{c.title}</span>
+                          <span className="chapter-list-title">{renderRuby(c.title, lang === 'ja' && showFurigana)}</span>
                         </button>
                       </li>
                     ))}
@@ -198,7 +198,7 @@ export default function App() {
             </div>
 
             <article className="chapter">
-              <h2 className="chapter-title">{chapter.title}</h2>
+              <h2 className="chapter-title">{renderRuby(chapter.title, lang === 'ja' && showFurigana)}</h2>
               {chapter.paragraphs.map((p, i) => (
                 <Paragraph
                   key={i}
