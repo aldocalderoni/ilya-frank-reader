@@ -1,0 +1,675 @@
+{
+  "title": "별 등불",
+  "author": "원작 이야기",
+  "chapters": [
+    {
+      "title": "제1장 — 할머니의 별",
+      "paragraphs": [
+        [
+          { "t": "옛날 옛적에,", "g": "Once upon a time," },
+          { "t": " 작은 산속 마을에", "g": "in a small mountain village," },
+          { "t": " 하늘이라는 아이가 살았다.", "g": "there lived a child named Haneul." },
+          { "t": " 하늘은 일곱 살이었다.", "g": "Haneul was seven years old." },
+          { "t": " 그의 눈은 까맣고,", "g": "His eyes were black," },
+          { "t": " 마음은 깊었다.", "g": "and his heart was deep." }
+        ],
+        [
+          { "t": "하늘은 할머니와 함께 살았다.", "g": "Haneul lived with his grandmother." },
+          { "t": " 그들의 집은 작고 오래되었다.", "g": "Their house was small and old." },
+          { "t": " 집 앞에는 큰 소나무 한 그루가", "g": "In front of the house, a large pine tree" },
+          { "t": " 조용히 서 있었다.", "g": "stood quietly." }
+        ],
+        [
+          { "t": "어느 가을 저녁,", "g": "One autumn evening," },
+          { "t": " 바람이 차가워질 때,", "g": "when the wind grew cold," },
+          { "t": " 할머니는 하늘을 불렀다.", "g": "the grandmother called Haneul." },
+          { "t": " “얘야, 이리 와 앉아라.”", "g": "“Child, come and sit beside me.”" },
+          { "t": " 할머니가 부드럽게 말했다.", "g": "she said softly." },
+          { "t": " 하늘은 할머니 옆에 앉았다.", "g": "Haneul sat down next to her." }
+        ],
+        [
+          { "t": "“하늘아, 너도 이제", "g": "“Haneul, the time has come" },
+          { "t": " 자랄 때가 되었구나.”", "g": "for you to grow up.”" },
+          { "t": " 할머니가 말했다.", "g": "the grandmother said." },
+          { "t": " “세상에는 일곱 가지 비밀이 있단다.", "g": "“There are seven secrets in the world." },
+          { "t": " 그것들을 다 만나야,", "g": "Only when you have met them all," },
+          { "t": " 사람이 진짜 사람이 된단다.”", "g": "do you become truly human.”" }
+        ],
+        [
+          { "t": "“비밀들은 어디에 있어요?”", "g": "“Where are these secrets?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 할머니는 미소를 지으며", "g": "The grandmother smiled" },
+          { "t": " 작은 등불 하나를 꺼냈다.", "g": "and brought out a small lantern." },
+          { "t": " 그것은 별처럼 노랗게 빛났다.", "g": "It glowed yellow like a star." }
+        ],
+        [
+          { "t": "“이건 옛날에", "g": "“Long ago" },
+          { "t": " 하늘에서 떨어진 별이란다.", "g": "this star fell from the sky." },
+          { "t": " 이 등불을 들고 잠들면,", "g": "If you sleep holding it," },
+          { "t": " 꿈속에서", "g": "in your dream" },
+          { "t": " 길을 보여 줄 거야.", "g": "it will show you the way." },
+          { "t": " 일곱 비밀을 만나고,", "g": "Meet the seven secrets," },
+          { "t": " 다시 돌아오너라.”", "g": "and then return home.”" }
+        ],
+        [
+          { "t": "하늘은 두 손으로 등불을 받았다.", "g": "Haneul took the lantern with both hands." },
+          { "t": " 등불은 따뜻하고 가벼웠다.", "g": "It was warm and light." },
+          { "t": " 그날 밤,", "g": "That night," },
+          { "t": " 하늘은 자리에 누웠다.", "g": "Haneul lay down to sleep." },
+          { "t": " 등불은 머리맡에서", "g": "By his pillow the lantern" },
+          { "t": " 조용히 빛났다.", "g": "shone quietly." },
+          { "t": " 그리고 꿈속에서,", "g": "And in his dream," },
+          { "t": " 긴 여행이 시작되었다.", "g": "a long journey began." }
+        ]
+      ]
+    },
+    {
+      "title": "제2장 — 천 살 된 나무",
+      "paragraphs": [
+        [
+          { "t": "하늘은 푸른 들판에 서 있었다.", "g": "Haneul stood in a green field." },
+          { "t": " 바람이 부드럽게 불었다.", "g": "The wind blew gently." },
+          { "t": " 그는 등불을 들고", "g": "Carrying the lantern," },
+          { "t": " 천천히 걸었다.", "g": "he walked slowly." }
+        ],
+        [
+          { "t": "얼마쯤 걸었을 때,", "g": "After he had walked a while," },
+          { "t": " 그는 큰 나무 한 그루를 보았다.", "g": "he saw a great tree." },
+          { "t": " 그 나무는 매우 컸다.", "g": "It was very tall." },
+          { "t": " 그 끝이 하늘에 닿을 듯했다.", "g": "Its top seemed to touch the sky." }
+        ],
+        [
+          { "t": "“안녕하세요, 큰 나무님.”", "g": "“Hello, great tree.”" },
+          { "t": " 하늘이 인사했다.", "g": "Haneul greeted it." },
+          { "t": " 나무는 잎을 흔들며 대답했다.", "g": "The tree answered, shaking its leaves." },
+          { "t": " “안녕, 작은 아이야.", "g": "“Hello, little child." },
+          { "t": " 무엇을 찾고 있니?”", "g": "What are you looking for?”" }
+        ],
+        [
+          { "t": "“비밀을 찾고 있어요.", "g": "“I am searching for a secret." },
+          { "t": " 할머니께서", "g": "My grandmother" },
+          { "t": " 일곱 가지 비밀을", "g": "told me to meet" },
+          { "t": " 만나라고 하셨어요.”", "g": "seven secrets.”" }
+        ],
+        [
+          { "t": "나무는 잠시 조용했다.", "g": "The tree was quiet for a while." },
+          { "t": " 그리고 천천히 말했다.", "g": "Then it spoke slowly." },
+          { "t": " “나는 이곳에서", "g": "“I have lived here" },
+          { "t": " 천 년을 살았단다.", "g": "for a thousand years." },
+          { "t": " 많은 사람들을 보았지.”", "g": "I have seen many people.”" }
+        ],
+        [
+          { "t": "“어떤 사람들을 보셨어요?”", "g": "“What kind of people have you seen?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 나무가 부드럽게 대답했다.", "g": "The tree answered gently." }
+        ],
+        [
+          { "t": "“어떤 사람은", "g": "“Some people," },
+          { "t": " 더운 날에", "g": "on hot days," },
+          { "t": " 나에게 물을 주었어.", "g": "gave me water." },
+          { "t": " 어떤 사람은", "g": "Some" },
+          { "t": " 내 그늘에 앉아", "g": "sat in my shade" },
+          { "t": " 노래를 불렀지.", "g": "and sang." },
+          { "t": " 어떤 사람은", "g": "Some" },
+          { "t": " 내 잎을 만지며", "g": "touched my leaves" },
+          { "t": " 웃었단다.”", "g": "and smiled.”" }
+        ],
+        [
+          { "t": "“그런 작은 일들이 비밀이에요?”", "g": "“Are such small things the secret?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 나무가 고개를 끄덕였다.", "g": "The tree nodded." }
+        ],
+        [
+          { "t": "“작은 친절은", "g": "“A small kindness" },
+          { "t": " 작아 보이지.", "g": "looks small." },
+          { "t": " 그러나 그것은", "g": "But it" },
+          { "t": " 천 년을 간단다.", "g": "lasts a thousand years." },
+          { "t": " 바람은 잊어도,", "g": "The wind forgets," },
+          { "t": " 나무는 기억한단다.", "g": "but the tree remembers." },
+          { "t": " 사람의 마음도 그래.", "g": "The human heart is the same." },
+          { "t": " 가장 작은 친절이", "g": "The smallest kindness" },
+          { "t": " 가장 오래 남는 법이지.”", "g": "stays the longest.”" }
+        ],
+        [
+          { "t": "하늘은 나무에게 인사하고", "g": "Haneul thanked the tree" },
+          { "t": " 다시 길을 떠났다.", "g": "and went on his way." },
+          { "t": " 들판에는", "g": "In the field" },
+          { "t": " 별처럼 작은 꽃들이", "g": "small flowers like little stars" },
+          { "t": " 피어 있었다.", "g": "were in bloom." },
+          { "t": " 그는 꽃들을 밟지 않으려고", "g": "He took care" },
+          { "t": " 조심해서 걸었다.", "g": "not to step on them." }
+        ]
+      ]
+    },
+    {
+      "title": "제3장 — 잊는 강",
+      "paragraphs": [
+        [
+          { "t": "하늘은 한참을 걸었다.", "g": "Haneul walked for a long time." },
+          { "t": " 그리고 큰 강에 도착했다.", "g": "Then he came to a great river." },
+          { "t": " 강물은 푸르고 조용했다.", "g": "The water was blue and quiet." }
+        ],
+        [
+          { "t": "그는 강가에 앉았다.", "g": "He sat down by the river." },
+          { "t": " 물에 자기 얼굴을 비춰 보았다.", "g": "He looked at his face in the water." },
+          { "t": " 그러나 얼굴이 보이자마자,", "g": "But as soon as his face appeared," },
+          { "t": " 곧 사라졌다.", "g": "it vanished." }
+        ],
+        [
+          { "t": "“이상하구나.”", "g": "“How strange.”" },
+          { "t": " 하늘이 말했다.", "g": "Haneul said." },
+          { "t": " 그때 강이 말했다.", "g": "Then the river spoke." },
+          { "t": " “안녕, 작은 아이야.", "g": "“Hello, little child." },
+          { "t": " 나는 잊는 강이란다.”", "g": "I am the river that forgets.”" }
+        ],
+        [
+          { "t": "“왜 잊으세요?”", "g": "“Why do you forget?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 강이 천천히 흐르며 대답했다.", "g": "The river answered as it flowed slowly." },
+          { "t": " “나는 매일", "g": "“Every day" },
+          { "t": " 많은 사람을 본단다.", "g": "I see many people." },
+          { "t": " 기쁜 사람도, 슬픈 사람도,", "g": "Happy people, sad people," },
+          { "t": " 화난 사람도 본다.", "g": "and angry people too." }
+        ],
+        [
+          { "t": "어떤 사람은 울며 와서", "g": "Some come crying," },
+          { "t": " 자기 슬픔을", "g": "and they lay" },
+          { "t": " 내 물에 띄운단다.", "g": "their sorrow on my water." },
+          { "t": " 어떤 사람은", "g": "Some come" },
+          { "t": " 미움을 갖고 와서", "g": "carrying hatred" },
+          { "t": " 던지고 가지.”", "g": "and throw it in.”" }
+        ],
+        [
+          { "t": "“그 슬픔과 미움은", "g": "“And those sorrows and hatreds," },
+          { "t": " 다 어디로 가요?”", "g": "where do they all go?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "강이 부드럽게 웃었다.", "g": "The river smiled softly." },
+          { "t": " “내가 다 흘려 보낸단다.", "g": "“I let them all flow away." },
+          { "t": " 내가 그것들을 기억한다면,", "g": "If I remembered them," },
+          { "t": " 나는 너무 무거워서", "g": "I would grow so heavy" },
+          { "t": " 흐르지 못할 거야.”", "g": "I could not flow.”" }
+        ],
+        [
+          { "t": "“바다는 어디에 있어요?”", "g": "“Where is the sea?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “저 멀리 있단다.", "g": "“Far away." },
+          { "t": " 거기에 닿으면,", "g": "When I reach it," },
+          { "t": " 모든 슬픔이 작아져서", "g": "every sorrow grows small" },
+          { "t": " 사라진단다.”", "g": "and vanishes.”" }
+        ],
+        [
+          { "t": "“사람도 그래야 한단다.”", "g": "“People should be the same.”" },
+          { "t": " 강이 말했다.", "g": "the river said." },
+          { "t": " “어떤 마음은", "g": "“Some feelings" },
+          { "t": " 흘려 보내야 한단다.", "g": "must be let go." },
+          { "t": " 꽉 잡고 있으면,", "g": "If you hold them tight," },
+          { "t": " 그 마음이", "g": "they will" },
+          { "t": " 너를 무겁게 만든단다.”", "g": "weigh you down.”" }
+        ],
+        [
+          { "t": "하늘은 강물에 손을 씻었다.", "g": "Haneul washed his hands in the river." },
+          { "t": " 그리고 마음속의 작은 미움도", "g": "And his small angers too" },
+          { "t": " 강물에 띄워 보냈다.", "g": "he set adrift on the water." },
+          { "t": " 마음이 가벼워졌다.", "g": "His heart felt lighter." },
+          { "t": " 그는 강에게 인사하고", "g": "He thanked the river" },
+          { "t": " 다시 길을 떠났다.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "제4장 — 듣는 돌",
+      "paragraphs": [
+        [
+          { "t": "하늘은 들판을 지나", "g": "Haneul crossed the field" },
+          { "t": " 작은 언덕에 올랐다.", "g": "and climbed a small hill." },
+          { "t": " 언덕 위에는", "g": "On the hilltop" },
+          { "t": " 회색 돌 하나가", "g": "a grey stone" },
+          { "t": " 조용히 앉아 있었다.", "g": "sat quietly." }
+        ],
+        [
+          { "t": "하늘은 그 옆에 앉았다.", "g": "Haneul sat down beside it." },
+          { "t": " “안녕하세요, 돌님.”", "g": "“Hello, stone.”" },
+          { "t": " 돌이 천천히 대답했다.", "g": "The stone answered slowly." },
+          { "t": " “안녕, 아이야.”", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "“당신은 무엇을 하세요?”", "g": "“What do you do?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “나는 듣는단다.”", "g": "“I listen.”" },
+          { "t": " 돌이 말했다.", "g": "the stone said." },
+          { "t": " “무엇을 들으세요?”", "g": "“What do you listen to?”" },
+          { "t": " “사람들의 마음을.”", "g": "“The hearts of people.”" }
+        ],
+        [
+          { "t": "돌이 천천히 이야기했다.", "g": "The stone began its story." },
+          { "t": " “수백 년 동안", "g": "“For hundreds of years" },
+          { "t": " 많은 사람이", "g": "many people" },
+          { "t": " 이 언덕에 올랐단다.", "g": "have climbed this hill." },
+          { "t": " 어떤 사람은 울었어.", "g": "Some cried." },
+          { "t": " 어떤 사람은 노래했지.", "g": "Some sang." },
+          { "t": " 어떤 사람은", "g": "Some" },
+          { "t": " 자기 비밀을", "g": "spoke their secrets" },
+          { "t": " 작은 목소리로 말했단다.”", "g": "in soft voices.”" }
+        ],
+        [
+          { "t": "“당신은 대답하지 않으셨어요?”", "g": "“Did you not answer them?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 돌이 부드럽게 말했다.", "g": "The stone said gently." },
+          { "t": " “나는 말하지 않았단다.", "g": "“I did not speak." },
+          { "t": " 다만 들었지.", "g": "I only listened." },
+          { "t": " 그것이 내가 줄 수 있는", "g": "That was the only gift" },
+          { "t": " 유일한 선물이었어.”", "g": "I had to give.”" }
+        ],
+        [
+          { "t": "“왜 그게 선물이에요?”", "g": "“Why is that a gift?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "돌이 말했다.", "g": "The stone said." },
+          { "t": " “사람은 자기 마음을 말할 때,", "g": "“When a person speaks their heart," },
+          { "t": " 무거운 짐을 내려놓는단다.", "g": "they set down a heavy load." },
+          { "t": " 듣는 사람이 있으면,", "g": "If someone is listening," },
+          { "t": " 그 짐이 가벼워져.", "g": "that load grows lighter." },
+          { "t": " 조용히 듣는 것만으로도", "g": "Simply by listening quietly," },
+          { "t": " 사랑이 된단다.”", "g": "you give love.”" }
+        ],
+        [
+          { "t": "하늘은 잠시 조용히 앉아", "g": "Haneul sat quietly for a while" },
+          { "t": " 바람 소리를 들었다.", "g": "and listened to the wind." },
+          { "t": " 그리고 자기 마음의 소리도", "g": "And his own heart’s voice too" },
+          { "t": " 들었다.", "g": "he listened to." },
+          { "t": " 그는 돌에게 인사하고", "g": "He thanked the stone" },
+          { "t": " 다시 길을 떠났다.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "제5장 — 이름 없는 바람",
+      "paragraphs": [
+        [
+          { "t": "하늘은 넓은 들판으로 들어섰다.", "g": "Haneul stepped into a wide plain." },
+          { "t": " 갑자기 부드러운 바람이", "g": "Suddenly a gentle wind" },
+          { "t": " 그를 둘러쌌다.", "g": "wrapped around him." },
+          { "t": " “누구세요?”", "g": "“Who are you?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “나는 바람이란다.”", "g": "“I am the wind.”" }
+        ],
+        [
+          { "t": "“바람님 이름은 뭐예요?”", "g": "“What is your name, wind?”" },
+          { "t": " 바람이 웃었다.", "g": "The wind laughed." },
+          { "t": " “나는 이름이 없단다.”", "g": "“I have no name.”" },
+          { "t": " “왜요?”", "g": "“Why?”" },
+          { "t": " “나는 어디든 가니까.", "g": "“Because I go everywhere." },
+          { "t": " 이름이 있으면", "g": "If I had a name," },
+          { "t": " 한 곳에 묶이게 되거든.”", "g": "I would be tied to one place.”" }
+        ],
+        [
+          { "t": "“이름이 없으면 외롭지 않아요?”", "g": "“Without a name, are you not lonely?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 바람이 부드럽게 말했다.", "g": "The wind spoke softly." },
+          { "t": " “외롭지 않아.", "g": "“I am not lonely." },
+          { "t": " 이름은 사람을 부르게 해 주지.", "g": "A name lets others call you." },
+          { "t": " 그러나 모든 것에", "g": "But not everything" },
+          { "t": " 이름이 필요한 건 아니야.”", "g": "needs a name.”" }
+        ],
+        [
+          { "t": "“어떤 것들은", "g": "“Some things" },
+          { "t": " 그냥 느끼는 거란다.", "g": "are simply felt." },
+          { "t": " 사랑처럼.", "g": "Like love." },
+          { "t": " 꿈처럼.", "g": "Like a dream." },
+          { "t": " 별빛처럼.”", "g": "Like starlight.”" }
+        ],
+        [
+          { "t": "“이름이 없으면", "g": "“Without a name," },
+          { "t": " 사람들이 잊을까 봐", "g": "do you not fear" },
+          { "t": " 무섭지 않으세요?”", "g": "people will forget you?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "바람이 살짝 웃었다.", "g": "The wind smiled." },
+          { "t": " “잊혀도 괜찮단다.", "g": "“To be forgotten is also fine." },
+          { "t": " 내가 지나갈 때,", "g": "When I pass," },
+          { "t": " 사람들의 머리카락이", "g": "people’s hair" },
+          { "t": " 잠시 흔들리지.", "g": "stirs for a moment." },
+          { "t": " 그것이면 충분해.”", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "하늘은 두 눈을 감았다.", "g": "Haneul closed his eyes." },
+          { "t": " 바람이 그의 얼굴을", "g": "The wind brushed his face" },
+          { "t": " 부드럽게 만지고 갔다.", "g": "softly and was gone." },
+          { "t": " 그는 어떤 비밀이", "g": "He understood that some secrets" },
+          { "t": " 이름 없이도 산다는 것을", "g": "can live without a name" },
+          { "t": " 알았다.", "g": "at all." },
+          { "t": " 그리고 다시 길을 떠났다.", "g": "And he went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "제6장 — 밤의 새",
+      "paragraphs": [
+        [
+          { "t": "해가 서쪽으로 천천히 졌다.", "g": "The sun set slowly in the west." },
+          { "t": " 하늘은 어두워지기 시작했고,", "g": "The sky began to darken," },
+          { "t": " 별들이 하나씩 떠올랐다.", "g": "and the stars rose one by one." }
+        ],
+        [
+          { "t": "하늘은 어느 나뭇가지 위에", "g": "On a branch" },
+          { "t": " 작은 새 한 마리를 보았다.", "g": "he saw a small bird." },
+          { "t": " 새는 밤하늘처럼 검었다.", "g": "It was as black as the night sky." },
+          { "t": " “안녕하세요.”", "g": "“Hello.”" },
+          { "t": " 하늘이 인사했다.", "g": "Haneul greeted it." },
+          { "t": " 새가 부드럽게 대답했다.", "g": "The bird answered gently." },
+          { "t": " “안녕, 아이야.”", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "“당신은 왜 이렇게 늦게까지", "g": "“Why are you still" },
+          { "t": " 깨어 있으세요?”", "g": "awake so late?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “나는 밤에 노래한단다.”", "g": "“I sing at night.”" },
+          { "t": " 새가 말했다.", "g": "the bird said." },
+          { "t": " “낮의 새들이 잠들 때,", "g": "“When the day birds sleep," },
+          { "t": " 나는 깨어 있어.”", "g": "I am awake.”" }
+        ],
+        [
+          { "t": "“왜 밤에 노래해요?”", "g": "“Why sing at night?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “낮은 시끄럽잖니.", "g": "“The day is noisy." },
+          { "t": " 내 노래는 슬프거든.", "g": "My song is sad." },
+          { "t": " 낮에 부르면", "g": "If I sang in the day," },
+          { "t": " 아무도 듣지 않아.”", "g": "no one would listen.”" }
+        ],
+        [
+          { "t": "“당신의 노래가 슬퍼요?”", "g": "“Your song is sad?”" },
+          { "t": " “그래.”", "g": "“Yes.”" },
+          { "t": " 새가 말했다.", "g": "the bird said." },
+          { "t": " “그러나 슬픔도", "g": "“But sadness too" },
+          { "t": " 아름다운 것이란다.”", "g": "is something beautiful.”" }
+        ],
+        [
+          { "t": "“슬픔이 어떻게 아름다워요?”", "g": "“How can sadness be beautiful?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " 새가 부드럽게 말했다.", "g": "The bird spoke softly." },
+          { "t": " “기쁨만 있는 마음은", "g": "“A heart with only joy" },
+          { "t": " 깊지 않단다.", "g": "is not deep." },
+          { "t": " 슬픔이 마음을 깊게 만든단다.", "g": "Sadness makes the heart deep." },
+          { "t": " 그래서 깊은 마음에는", "g": "And in a deep heart" },
+          { "t": " 더 많은 사랑이 들어갈 수 있어.”", "g": "more love can fit.”" }
+        ],
+        [
+          { "t": "새가 노래를 부르기 시작했다.", "g": "The bird began to sing." },
+          { "t": " 노래는 슬프고", "g": "The song was sad" },
+          { "t": " 천천히 흘렀다.", "g": "and flowed slowly." },
+          { "t": " 그러나 그 슬픔 속에는", "g": "Yet within that sadness" },
+          { "t": " 따뜻한 빛이 있었다.", "g": "there was a warm light." }
+        ],
+        [
+          { "t": "하늘은 가만히 앉아", "g": "Haneul sat still" },
+          { "t": " 그 노래를 들었다.", "g": "and listened to the song." },
+          { "t": " 그의 마음이 조금 슬퍼졌다.", "g": "His heart grew a little sad." },
+          { "t": " 그러나 동시에 더 깊어졌다.", "g": "But at the same time, deeper." },
+          { "t": " 노래가 끝나자", "g": "When the song ended," },
+          { "t": " 새는 조용히 사라졌다.", "g": "the bird quietly vanished." }
+        ]
+      ]
+    },
+    {
+      "title": "제7장 — 길 잃은 여우",
+      "paragraphs": [
+        [
+          { "t": "밤이 깊어졌다.", "g": "The night grew deep." },
+          { "t": " 하늘은 작은 숲을 지나갔다.", "g": "Haneul walked through a small forest." },
+          { "t": " 등불의 빛이", "g": "The lantern’s light" },
+          { "t": " 나뭇잎 사이로 흘렀다.", "g": "flowed between the leaves." }
+        ],
+        [
+          { "t": "그때 작은 울음 소리가 들렸다.", "g": "Then he heard a small crying sound." },
+          { "t": " 그는 멈춰 섰다.", "g": "He stopped." },
+          { "t": " 그리고 천천히", "g": "And slowly" },
+          { "t": " 그 소리를 따라갔다.", "g": "followed the sound." }
+        ],
+        [
+          { "t": "큰 나무 뒤에", "g": "Behind a great tree," },
+          { "t": " 작은 여우 한 마리가 있었다.", "g": "there was a small fox." },
+          { "t": " 여우는 외로워 보였다.", "g": "The fox looked lonely." },
+          { "t": " “왜 울고 있어요?”", "g": "“Why are you crying?”" },
+          { "t": " 하늘이 부드럽게 물었다.", "g": "Haneul asked gently." }
+        ],
+        [
+          { "t": "여우가 큰 눈을 들어 그를 보았다.", "g": "The fox looked up with big eyes." },
+          { "t": " “길을 잃었어.", "g": "“I am lost." },
+          { "t": " 집에 가는 길을 못 찾겠어.”", "g": "I cannot find the way home.”" },
+          { "t": " “어디 살아요?”", "g": "“Where do you live?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “산 너머에.", "g": "“Beyond the mountain." },
+          { "t": " 엄마가 거기서 기다리고 있어.”", "g": "My mother is waiting there.”" }
+        ],
+        [
+          { "t": "하늘은 잠시 생각했다.", "g": "Haneul thought for a moment." },
+          { "t": " 그도 자기 길을 알지 못했다.", "g": "He did not know his own way either." },
+          { "t": " 그러나 여우를 도와주고 싶었다.", "g": "Still, he wanted to help the fox." },
+          { "t": " “내가 같이 가 줄게.", "g": "“I will go with you." },
+          { "t": " 우리 같이 길을 찾아 보자.”", "g": "Together let us find the way.”" }
+        ],
+        [
+          { "t": "여우의 얼굴이 밝아졌다.", "g": "The fox’s face brightened." },
+          { "t": " 두 친구는 함께 걸었다.", "g": "The two friends walked together." },
+          { "t": " 하늘은 등불을 들고,", "g": "Haneul held the lantern," },
+          { "t": " 여우는 그 옆에서 걸었다.", "g": "and the fox walked beside him." }
+        ],
+        [
+          { "t": "별빛 아래에서", "g": "Under the starlight" },
+          { "t": " 그들은 산을 올라갔다.", "g": "they climbed the mountain." },
+          { "t": " 가다가 여우가", "g": "On the way, the fox" },
+          { "t": " 익숙한 나무를 보았다.", "g": "saw a familiar tree." },
+          { "t": " “여기 알아!”", "g": "“I know this place!”" },
+          { "t": " 여우가 외쳤다.", "g": "the fox cried." },
+          { "t": " “이쪽이야!”", "g": "“This way!”" }
+        ],
+        [
+          { "t": "곧 그들은", "g": "Soon they" },
+          { "t": " 작은 굴 앞에 도착했다.", "g": "reached a small den." },
+          { "t": " 어미 여우가", "g": "The mother fox" },
+          { "t": " 거기서 기다리고 있었다.", "g": "was waiting there." },
+          { "t": " 작은 여우는 어미에게 달려갔다.", "g": "The little fox ran to its mother." }
+        ],
+        [
+          { "t": "어미 여우가 하늘에게 인사했다.", "g": "The mother fox thanked Haneul." },
+          { "t": " “고마워요, 아이야.", "g": "“Thank you, child." },
+          { "t": " 당신이 우리 아이를", "g": "You brought our little one" },
+          { "t": " 데려다 주었네요.”", "g": "home to us.”" },
+          { "t": " 작은 여우가 말했다.", "g": "The little fox said." },
+          { "t": " “고마워.", "g": "“Thank you." },
+          { "t": " 너 덕분에 집에 왔어.”", "g": "Because of you, I am home.”" }
+        ],
+        [
+          { "t": "하늘은 미소 지었다.", "g": "Haneul smiled." },
+          { "t": " 그 순간,", "g": "In that moment," },
+          { "t": " 그는 어떤 따뜻함을", "g": "he felt a warmth" },
+          { "t": " 마음속에서 느꼈다.", "g": "inside his heart." }
+        ],
+        [
+          { "t": "“근데 너도 기억해라.”", "g": "“But remember this too.”" },
+          { "t": " 여우가 말했다.", "g": "the fox said." },
+          { "t": " “다른 사람을 도울 때,", "g": "“When you help another," },
+          { "t": " 너 자신도", "g": "you yourself also" },
+          { "t": " 길을 찾는단다.”", "g": "find your own way.”" }
+        ],
+        [
+          { "t": "하늘은 그 말을 마음에 새겼다.", "g": "Haneul wrote those words on his heart." },
+          { "t": " 그리고 새 길로 다시 떠났다.", "g": "And he set out on a new path." }
+        ]
+      ]
+    },
+    {
+      "title": "제8장 — 달의 거울",
+      "paragraphs": [
+        [
+          { "t": "산을 내려가자,", "g": "When he came down the mountain," },
+          { "t": " 하늘은 작고 둥근 호수를 보았다.", "g": "Haneul saw a small round pond." },
+          { "t": " 호수는 하나도 움직이지 않았다.", "g": "The pond did not move at all." },
+          { "t": " 그 위에는 달이", "g": "On its surface the moon" },
+          { "t": " 가득 비치고 있었다.", "g": "was reflected fully." }
+        ],
+        [
+          { "t": "하늘은 호수 옆에 무릎을 꿇었다.", "g": "Haneul knelt beside the pond." },
+          { "t": " 달이 너무 아름다웠다.", "g": "The moon was so beautiful." },
+          { "t": " 마치 진짜 달이", "g": "It seemed as if the real moon" },
+          { "t": " 호수 안에 살고 있는 것 같았다.", "g": "lived inside the pond." }
+        ],
+        [
+          { "t": "하늘은 손을 뻗었다.", "g": "Haneul reached out his hand." },
+          { "t": " 달을 만지고 싶었다.", "g": "He wanted to touch the moon." },
+          { "t": " 그러나 그가 손을 물에 담그자,", "g": "But the moment his hand touched the water," },
+          { "t": " 달이 흩어졌다.", "g": "the moon scattered." },
+          { "t": " 작은 물결이 호수를 흔들었다.", "g": "Small ripples shook the pond." },
+          { "t": " 달은 사라졌다.", "g": "The moon was gone." }
+        ],
+        [
+          { "t": "하늘은 슬퍼졌다.", "g": "Haneul felt sad." },
+          { "t": " 그때 부드러운 목소리가 들렸다.", "g": "Then a gentle voice spoke." },
+          { "t": " “기다리렴, 아이야.”", "g": "“Wait, child.”" },
+          { "t": " 그것은 호수의 목소리였다.", "g": "It was the voice of the pond." },
+          { "t": " “내가 다시 조용해질 때까지", "g": "“Wait until I am still again," },
+          { "t": " 기다려라.”", "g": "and you will see.”" }
+        ],
+        [
+          { "t": "하늘은 가만히 앉아 기다렸다.", "g": "Haneul sat quietly and waited." },
+          { "t": " 시간이 천천히 흘렀다.", "g": "Time passed slowly." },
+          { "t": " 물결이 잠잠해졌다.", "g": "The ripples grew calm." },
+          { "t": " 그리고 달이", "g": "And the moon" },
+          { "t": " 다시 호수 위에 나타났다.", "g": "appeared again on the pond." },
+          { "t": " 더욱 아름답게.", "g": "Even more beautiful than before." }
+        ],
+        [
+          { "t": "호수가 말했다.", "g": "The pond said." },
+          { "t": " “아름다움은", "g": "“Beauty" },
+          { "t": " 가만히 있을 때 보인단다.", "g": "is seen in stillness." },
+          { "t": " 잡으려 하면 사라진단다.”", "g": "If you try to grasp it, it disappears.”" }
+        ],
+        [
+          { "t": "“그럼 어떻게 해야 해요?”", "g": "“Then what must I do?”" },
+          { "t": " 하늘이 물었다.", "g": "Haneul asked." },
+          { "t": " “그냥 보아라.", "g": "“Simply look." },
+          { "t": " 조용히 보아라.", "g": "Look quietly." },
+          { "t": " 그것이면 충분하단다.”", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "하늘은 무릎을 꿇은 채로", "g": "Still on his knees," },
+          { "t": " 달을 오래 바라보았다.", "g": "Haneul gazed at the moon for a long time." },
+          { "t": " 그의 마음이", "g": "His heart" },
+          { "t": " 호수처럼 잠잠해졌다.", "g": "grew still like the pond." },
+          { "t": " 그제야 그는", "g": "Only then did he" },
+          { "t": " 달의 진짜 아름다움을 보았다.", "g": "see the moon’s true beauty." }
+        ]
+      ]
+    },
+    {
+      "title": "제9장 — 집으로",
+      "paragraphs": [
+        [
+          { "t": "호수를 떠나며,", "g": "As he left the pond," },
+          { "t": " 하늘은 등불을 보았다.", "g": "Haneul looked at his lantern." },
+          { "t": " 등불의 빛이", "g": "Its light" },
+          { "t": " 천천히 줄어들고 있었다.", "g": "was slowly fading." },
+          { "t": " 그러나 따뜻함은 그대로였다.", "g": "But its warmth was unchanged." }
+        ],
+        [
+          { "t": "“이제 일곱 비밀을 다 만났구나.”", "g": "“I have met all seven secrets now.”" },
+          { "t": " 하늘이 혼자 말했다.", "g": "Haneul said to himself." },
+          { "t": " 갑자기 그는", "g": "Suddenly he" },
+          { "t": " 자기 할머니가 그리워졌다.", "g": "missed his grandmother." },
+          { "t": " 그는 집으로 가는 길을", "g": "He began to look for" },
+          { "t": " 찾기 시작했다.", "g": "the way home." }
+        ],
+        [
+          { "t": "그러나 어디로 가야 할지 몰랐다.", "g": "But he did not know which way to go." },
+          { "t": " 길은 끝없이 보였다.", "g": "The path seemed endless." },
+          { "t": " 그때 부드러운 바람이 다시 불었다.", "g": "Then the gentle wind blew again." },
+          { "t": " “이리 와라, 아이야.”", "g": "“Come this way, child.”" },
+          { "t": " 바람이 속삭였다.", "g": "the wind whispered." }
+        ],
+        [
+          { "t": "하늘은 바람을 따라갔다.", "g": "Haneul followed the wind." },
+          { "t": " 잠시 후,", "g": "After a while," },
+          { "t": " 익숙한 소나무가 보였다.", "g": "he saw a familiar pine tree." },
+          { "t": " 할머니의 집이었다!", "g": "It was grandmother’s house!" },
+          { "t": " 하늘은 달려갔다.", "g": "Haneul ran." },
+          { "t": " 할머니가 문 앞에서", "g": "His grandmother" },
+          { "t": " 그를 기다리고 있었다.", "g": "was waiting at the door." }
+        ],
+        [
+          { "t": "“할머니!”", "g": "“Grandmother!”" },
+          { "t": " 하늘이 외쳤다.", "g": "Haneul cried." },
+          { "t": " 할머니는 미소를 지었다.", "g": "She smiled." },
+          { "t": " “어서 오너라.”", "g": "“Welcome home.”" },
+          { "t": " 하늘은 등불을 할머니에게 돌려 드렸다.", "g": "Haneul offered the lantern back to her." },
+          { "t": " “할머니, 일곱 비밀을 다 만났어요.”", "g": "“Grandmother, I met all seven secrets.”" }
+        ],
+        [
+          { "t": "“정말?”", "g": "“Truly?”" },
+          { "t": " 할머니가 물었다.", "g": "she asked." },
+          { "t": " “그래서, 무엇을 배웠니?”", "g": "“And what did you learn?”" },
+          { "t": " 하늘은 잠시 생각했다.", "g": "Haneul thought for a moment." }
+        ],
+        [
+          { "t": "그는 천 살 된 나무를 떠올렸다.", "g": "He remembered the thousand-year-old tree." },
+          { "t": " 잊는 강과 듣는 돌도.", "g": "And the river that forgets, and the listening stone." },
+          { "t": " 이름 없는 바람과 밤의 새도.", "g": "The nameless wind, and the night-bird." },
+          { "t": " 길 잃은 여우와 달의 거울도.", "g": "The lost fox, and the moon’s mirror." }
+        ],
+        [
+          { "t": "“할머니,” 그가 말했다.", "g": "“Grandmother,” he said." },
+          { "t": " “작은 친절은 오래 남아요.", "g": "“Small kindnesses last a long time." },
+          { "t": " 어떤 마음은 흘려 보내야 해요.", "g": "Some feelings must be let go." },
+          { "t": " 조용히 듣는 것도 사랑이에요.", "g": "Listening quietly is also love." },
+          { "t": " 이름이 없어도", "g": "Even without a name," },
+          { "t": " 어떤 것은 살아요.", "g": "some things still live." },
+          { "t": " 슬픔도 아름다워요.", "g": "Sadness too is beautiful." },
+          { "t": " 남을 돕는 것이", "g": "Helping another" },
+          { "t": " 자기를 돕는 거예요.", "g": "is helping yourself." },
+          { "t": " 아름다움은", "g": "And beauty" },
+          { "t": " 가만히 있을 때 보여요.”", "g": "is seen in stillness.”" }
+        ],
+        [
+          { "t": "할머니의 눈에는", "g": "In the grandmother’s eyes" },
+          { "t": " 작은 눈물이 빛났다.", "g": "small tears shone." },
+          { "t": " 그녀는 하늘의 머리를 쓰다듬었다.", "g": "She stroked Haneul’s hair." },
+          { "t": " “잘했구나.”", "g": "“You have done well.”" },
+          { "t": " 그녀가 말했다.", "g": "she said." },
+          { "t": " “그런데, 얘야,", "g": "“But, my child," },
+          { "t": " 이 등불은 이제 네 것이란다.”", "g": "this lantern is yours now.”" }
+        ],
+        [
+          { "t": "하늘은 놀라서 할머니를 보았다.", "g": "Haneul looked at her in surprise." },
+          { "t": " “그게 무슨 말씀이세요?”", "g": "“What do you mean?”" },
+          { "t": " 할머니가 부드럽게 웃었다.", "g": "She smiled gently." },
+          { "t": " “처음에는 등불이", "g": "“At first, the lantern" },
+          { "t": " 너에게 길을 보여 주었지.", "g": "showed you the way." },
+          { "t": " 이제는 네가", "g": "Now it is you who" },
+          { "t": " 그 빛을 마음에 가지고 있단다.", "g": "carry that light in your heart." },
+          { "t": " 다른 사람들에게 그 빛을 전해 주렴.", "g": "Pass that light on to others." },
+          { "t": " 그것이 마지막 비밀이란다.”", "g": "That is the last secret.”" }
+        ],
+        [
+          { "t": "하늘은 등불을 다시 두 손으로 받았다.", "g": "Haneul took the lantern in both hands again." },
+          { "t": " 등불이 다시 환하게 빛났다.", "g": "It shone bright once more." },
+          { "t": " 별처럼.", "g": "Like a star." }
+        ],
+        [
+          { "t": "그날 밤부터,", "g": "From that night onwards," },
+          { "t": " 하늘은 마을의 아이들에게", "g": "Haneul began to share" },
+          { "t": " 자기 이야기를 나누기 시작했다.", "g": "his stories with the village children." },
+          { "t": " 그리고 등불은", "g": "And the lantern," },
+          { "t": " 한 사람의 마음에서", "g": "from one heart" },
+          { "t": " 다른 사람의 마음으로", "g": "to another," },
+          { "t": " 빛을 옮겨 갔다.", "g": "carried its light onward." }
+        ],
+        [
+          { "t": "그것이 별 등불의 이야기다.", "g": "And that is the tale of the Star Lantern." }
+        ]
+      ]
+    }
+  ]
+}

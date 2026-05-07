@@ -1,0 +1,674 @@
+{
+  "title": "Звёздный Фонарик",
+  "author": "Оригинальная сказка",
+  "chapters": [
+    {
+      "title": "Глава 1 — Звезда бабушки",
+      "paragraphs": [
+        [
+          { "t": "Однажды давным-давно,", "g": "Once upon a time," },
+          { "t": " в маленькой деревне в горах,", "g": "in a small mountain village," },
+          { "t": " жил мальчик по имени Ханыль.", "g": "there lived a child named Haneul." },
+          { "t": " Ханылю было семь лет.", "g": "Haneul was seven years old." },
+          { "t": " Глаза его были чёрные,", "g": "His eyes were black," },
+          { "t": " а сердце глубокое.", "g": "and his heart was deep." }
+        ],
+        [
+          { "t": "Ханыль жил со своей бабушкой.", "g": "Haneul lived with his grandmother." },
+          { "t": " Их дом был маленький и старый.", "g": "Their house was small and old." },
+          { "t": " Перед домом большая сосна", "g": "In front of the house, a large pine tree" },
+          { "t": " тихо стояла.", "g": "stood quietly." }
+        ],
+        [
+          { "t": "Однажды осенним вечером,", "g": "One autumn evening," },
+          { "t": " когда ветер стал холодным,", "g": "when the wind grew cold," },
+          { "t": " бабушка позвала Ханыля.", "g": "the grandmother called Haneul." },
+          { "t": " «Дитя моё, иди сюда, садись рядом со мной»,", "g": "“Child, come and sit beside me,”" },
+          { "t": " ласково сказала она.", "g": "she said softly." },
+          { "t": " Ханыль сел рядом с ней.", "g": "Haneul sat down next to her." }
+        ],
+        [
+          { "t": "«Ханыль, пришло время", "g": "“Haneul, the time has come" },
+          { "t": " тебе вырасти»,", "g": "for you to grow up,”" },
+          { "t": " сказала бабушка.", "g": "the grandmother said." },
+          { "t": " «В мире есть семь тайн.", "g": "“There are seven secrets in the world." },
+          { "t": " Только встретив их все,", "g": "Only when you have met them all," },
+          { "t": " ты станешь настоящим человеком».", "g": "do you become truly human.”" }
+        ],
+        [
+          { "t": "«Где же эти тайны?»", "g": "“Where are these secrets?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Бабушка улыбнулась", "g": "The grandmother smiled" },
+          { "t": " и достала маленький фонарик.", "g": "and brought out a small lantern." },
+          { "t": " Он светился жёлтым, как звезда.", "g": "It glowed yellow like a star." }
+        ],
+        [
+          { "t": "«Давным-давно,", "g": "“Long ago" },
+          { "t": " эта звезда упала с неба.", "g": "this star fell from the sky." },
+          { "t": " Если ты заснёшь, держа её,", "g": "If you sleep holding it," },
+          { "t": " во сне", "g": "in your dream" },
+          { "t": " она покажет тебе путь.", "g": "it will show you the way." },
+          { "t": " Встреть семь тайн,", "g": "Meet the seven secrets," },
+          { "t": " и потом возвращайся домой».", "g": "and then return home.”" }
+        ],
+        [
+          { "t": "Ханыль взял фонарик обеими руками.", "g": "Haneul took the lantern with both hands." },
+          { "t": " Он был тёплый и лёгкий.", "g": "It was warm and light." },
+          { "t": " Той ночью,", "g": "That night," },
+          { "t": " Ханыль лёг спать.", "g": "Haneul lay down to sleep." },
+          { "t": " Возле подушки фонарик", "g": "By his pillow the lantern" },
+          { "t": " тихо светил.", "g": "shone quietly." },
+          { "t": " И во сне его,", "g": "And in his dream," },
+          { "t": " началось долгое путешествие.", "g": "a long journey began." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 2 — Тысячелетнее дерево",
+      "paragraphs": [
+        [
+          { "t": "Ханыль стоял на зелёном поле.", "g": "Haneul stood in a green field." },
+          { "t": " Ветер дул мягко.", "g": "The wind blew gently." },
+          { "t": " Неся фонарик,", "g": "Carrying the lantern," },
+          { "t": " он шёл медленно.", "g": "he walked slowly." }
+        ],
+        [
+          { "t": "Через некоторое время", "g": "After he had walked a while," },
+          { "t": " он увидел большое дерево.", "g": "he saw a great tree." },
+          { "t": " Оно было очень высоким.", "g": "It was very tall." },
+          { "t": " Его вершина, казалось, касалась неба.", "g": "Its top seemed to touch the sky." }
+        ],
+        [
+          { "t": "«Здравствуй, большое дерево»,", "g": "“Hello, great tree.”" },
+          { "t": " поприветствовал Ханыль.", "g": "Haneul greeted it." },
+          { "t": " Дерево ответило, тряся листьями.", "g": "The tree answered, shaking its leaves." },
+          { "t": " «Здравствуй, маленький ребёнок.", "g": "“Hello, little child." },
+          { "t": " Что ты ищешь?»", "g": "What are you looking for?”" }
+        ],
+        [
+          { "t": "«Я ищу тайну.", "g": "“I am searching for a secret." },
+          { "t": " Бабушка моя", "g": "My grandmother" },
+          { "t": " велела мне встретить", "g": "told me to meet" },
+          { "t": " семь тайн».", "g": "seven secrets.”" }
+        ],
+        [
+          { "t": "Дерево молчало мгновение.", "g": "The tree was quiet for a while." },
+          { "t": " Потом заговорило медленно.", "g": "Then it spoke slowly." },
+          { "t": " «Я живу здесь", "g": "“I have lived here" },
+          { "t": " тысячу лет.", "g": "for a thousand years." },
+          { "t": " Я видело много людей».", "g": "I have seen many people.”" }
+        ],
+        [
+          { "t": "«Каких людей ты видело?»", "g": "“What kind of people have you seen?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Дерево ответило мягко.", "g": "The tree answered gently." }
+        ],
+        [
+          { "t": "«Некоторые люди,", "g": "“Some people," },
+          { "t": " в жаркие дни,", "g": "on hot days," },
+          { "t": " давали мне воду.", "g": "gave me water." },
+          { "t": " Некоторые", "g": "Some" },
+          { "t": " садились в моей тени", "g": "sat in my shade" },
+          { "t": " и пели.", "g": "and sang." },
+          { "t": " Некоторые", "g": "Some" },
+          { "t": " касались моих листьев", "g": "touched my leaves" },
+          { "t": " и улыбались».", "g": "and smiled.”" }
+        ],
+        [
+          { "t": "«Такие маленькие вещи и есть тайна?»", "g": "“Are such small things the secret?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Дерево кивнуло.", "g": "The tree nodded." }
+        ],
+        [
+          { "t": "«Маленькая доброта", "g": "“A small kindness" },
+          { "t": " кажется маленькой.", "g": "looks small." },
+          { "t": " Но она", "g": "But it" },
+          { "t": " длится тысячу лет.", "g": "lasts a thousand years." },
+          { "t": " Ветер забывает,", "g": "The wind forgets," },
+          { "t": " но дерево помнит.", "g": "but the tree remembers." },
+          { "t": " Сердце человека такое же.", "g": "The human heart is the same." },
+          { "t": " Самая маленькая доброта", "g": "The smallest kindness" },
+          { "t": " остаётся дольше всего».", "g": "stays the longest.”" }
+        ],
+        [
+          { "t": "Ханыль поблагодарил дерево", "g": "Haneul thanked the tree" },
+          { "t": " и пошёл дальше своей дорогой.", "g": "and went on his way." },
+          { "t": " На поле", "g": "In the field" },
+          { "t": " маленькие цветы как маленькие звёзды", "g": "small flowers like little stars" },
+          { "t": " цвели.", "g": "were in bloom." },
+          { "t": " Он постарался", "g": "He took care" },
+          { "t": " не наступить на них.", "g": "not to step on them." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 3 — Река, что забывает",
+      "paragraphs": [
+        [
+          { "t": "Ханыль шёл долго.", "g": "Haneul walked for a long time." },
+          { "t": " Потом дошёл до большой реки.", "g": "Then he came to a great river." },
+          { "t": " Вода была голубой и тихой.", "g": "The water was blue and quiet." }
+        ],
+        [
+          { "t": "Он сел у реки.", "g": "He sat down by the river." },
+          { "t": " Посмотрел на своё лицо в воде.", "g": "He looked at his face in the water." },
+          { "t": " Но как только лицо появилось,", "g": "But as soon as his face appeared," },
+          { "t": " оно исчезло.", "g": "it vanished." }
+        ],
+        [
+          { "t": "«Как странно»,", "g": "“How strange.”" },
+          { "t": " сказал Ханыль.", "g": "Haneul said." },
+          { "t": " Тогда река заговорила.", "g": "Then the river spoke." },
+          { "t": " «Здравствуй, маленький ребёнок.", "g": "“Hello, little child." },
+          { "t": " Я река, что забывает».", "g": "I am the river that forgets.”" }
+        ],
+        [
+          { "t": "«Почему ты забываешь?»", "g": "“Why do you forget?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Река отвечала, медленно струясь:", "g": "The river answered as it flowed slowly:" },
+          { "t": " «Каждый день", "g": "“Every day" },
+          { "t": " я вижу много людей.", "g": "I see many people." },
+          { "t": " Радостных, печальных,", "g": "Happy people, sad people," },
+          { "t": " и сердитых тоже.", "g": "and angry people too." }
+        ],
+        [
+          { "t": "Некоторые приходят плача,", "g": "Some come crying," },
+          { "t": " и кладут свою печаль", "g": "and they lay" },
+          { "t": " на мою воду.", "g": "their sorrow on my water." },
+          { "t": " Некоторые приходят", "g": "Some come" },
+          { "t": " неся ненависть", "g": "carrying hatred" },
+          { "t": " и бросают её внутрь».", "g": "and throw it in.”" }
+        ],
+        [
+          { "t": "«А все эти печали и ненависти,", "g": "“And those sorrows and hatreds," },
+          { "t": " куда они все деваются?»", "g": "where do they all go?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "Река улыбнулась мягко.", "g": "The river smiled softly." },
+          { "t": " «Я уношу их все.", "g": "“I let them all flow away." },
+          { "t": " Если бы я их помнила,", "g": "If I remembered them," },
+          { "t": " я стала бы такой тяжёлой,", "g": "I would grow so heavy" },
+          { "t": " что не могла бы течь».", "g": "I could not flow.”" }
+        ],
+        [
+          { "t": "«Где море?»", "g": "“Where is the sea?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Далеко отсюда.", "g": "“Far away." },
+          { "t": " Когда я достигаю его,", "g": "When I reach it," },
+          { "t": " каждая печаль становится маленькой", "g": "every sorrow grows small" },
+          { "t": " и исчезает».", "g": "and vanishes.”" }
+        ],
+        [
+          { "t": "«Люди должны быть такими же»,", "g": "“People should be the same.”" },
+          { "t": " сказала река.", "g": "the river said." },
+          { "t": " «Некоторые чувства", "g": "“Some feelings" },
+          { "t": " нужно отпустить.", "g": "must be let go." },
+          { "t": " Если ты держишь их крепко,", "g": "If you hold them tight," },
+          { "t": " они", "g": "they will" },
+          { "t": " сделают тебя тяжёлым».", "g": "weigh you down.”" }
+        ],
+        [
+          { "t": "Ханыль помыл руки в реке.", "g": "Haneul washed his hands in the river." },
+          { "t": " И свой маленький гнев тоже", "g": "And his small angers too" },
+          { "t": " пустил по воде.", "g": "he set adrift on the water." },
+          { "t": " Сердце стало легче.", "g": "His heart felt lighter." },
+          { "t": " Он поблагодарил реку", "g": "He thanked the river" },
+          { "t": " и пошёл дальше своей дорогой.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 4 — Слушающий камень",
+      "paragraphs": [
+        [
+          { "t": "Ханыль пересёк поле", "g": "Haneul crossed the field" },
+          { "t": " и поднялся на маленький холм.", "g": "and climbed a small hill." },
+          { "t": " На вершине холма", "g": "On the hilltop" },
+          { "t": " серый камень", "g": "a grey stone" },
+          { "t": " тихо лежал.", "g": "sat quietly." }
+        ],
+        [
+          { "t": "Ханыль сел рядом с ним.", "g": "Haneul sat down beside it." },
+          { "t": " «Здравствуй, камень».", "g": "“Hello, stone.”" },
+          { "t": " Камень медленно ответил.", "g": "The stone answered slowly." },
+          { "t": " «Здравствуй, дитя».", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "«Что ты делаешь?»", "g": "“What do you do?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Я слушаю»,", "g": "“I listen,”" },
+          { "t": " сказал камень.", "g": "the stone said." },
+          { "t": " «Что ты слушаешь?»", "g": "“What do you listen to?”" },
+          { "t": " «Сердца людей».", "g": "“The hearts of people.”" }
+        ],
+        [
+          { "t": "Камень начал свой рассказ.", "g": "The stone began its story." },
+          { "t": " «Сотни лет", "g": "“For hundreds of years" },
+          { "t": " многие люди", "g": "many people" },
+          { "t": " поднимались на этот холм.", "g": "have climbed this hill." },
+          { "t": " Некоторые плакали.", "g": "Some cried." },
+          { "t": " Некоторые пели.", "g": "Some sang." },
+          { "t": " Некоторые", "g": "Some" },
+          { "t": " говорили свои тайны", "g": "spoke their secrets" },
+          { "t": " тихим голосом».", "g": "in soft voices.”" }
+        ],
+        [
+          { "t": "«Ты не отвечал им?»", "g": "“Did you not answer them?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Камень мягко сказал.", "g": "The stone said gently." },
+          { "t": " «Я не говорил.", "g": "“I did not speak." },
+          { "t": " Только слушал.", "g": "I only listened." },
+          { "t": " Это был единственный дар,", "g": "That was the only gift" },
+          { "t": " который я мог дать».", "g": "I had to give.”" }
+        ],
+        [
+          { "t": "«Почему это дар?»", "g": "“Why is that a gift?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "Камень сказал.", "g": "The stone said." },
+          { "t": " «Когда человек говорит то, что у него на сердце,", "g": "“When a person speaks their heart," },
+          { "t": " он опускает тяжёлую ношу.", "g": "they set down a heavy load." },
+          { "t": " Если кто-то слушает,", "g": "If someone is listening," },
+          { "t": " эта ноша становится легче.", "g": "that load grows lighter." },
+          { "t": " Просто слушая молча,", "g": "Simply by listening quietly," },
+          { "t": " ты даёшь любовь».", "g": "you give love.”" }
+        ],
+        [
+          { "t": "Ханыль сидел молча какое-то время", "g": "Haneul sat quietly for a while" },
+          { "t": " и слушал ветер.", "g": "and listened to the wind." },
+          { "t": " И голос своего сердца тоже", "g": "And his own heart’s voice too" },
+          { "t": " он слушал.", "g": "he listened to." },
+          { "t": " Он поблагодарил камень", "g": "He thanked the stone" },
+          { "t": " и пошёл дальше своей дорогой.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 5 — Безымянный ветер",
+      "paragraphs": [
+        [
+          { "t": "Ханыль вошёл в широкую равнину.", "g": "Haneul stepped into a wide plain." },
+          { "t": " Внезапно мягкий ветер", "g": "Suddenly a gentle wind" },
+          { "t": " окружил его.", "g": "wrapped around him." },
+          { "t": " «Кто ты?»", "g": "“Who are you?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Я ветер».", "g": "“I am the wind.”" }
+        ],
+        [
+          { "t": "«Как тебя зовут, ветер?»", "g": "“What is your name, wind?”" },
+          { "t": " Ветер засмеялся.", "g": "The wind laughed." },
+          { "t": " «У меня нет имени».", "g": "“I have no name.”" },
+          { "t": " «Почему?»", "g": "“Why?”" },
+          { "t": " «Потому что я хожу везде.", "g": "“Because I go everywhere." },
+          { "t": " Если бы у меня было имя,", "g": "If I had a name," },
+          { "t": " я был бы привязан к одному месту».", "g": "I would be tied to one place.”" }
+        ],
+        [
+          { "t": "«Без имени, разве тебе не одиноко?»", "g": "“Without a name, are you not lonely?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Ветер заговорил мягко.", "g": "The wind spoke softly." },
+          { "t": " «Я не одинок.", "g": "“I am not lonely." },
+          { "t": " Имя позволяет другим звать тебя.", "g": "A name lets others call you." },
+          { "t": " Но не всему", "g": "But not everything" },
+          { "t": " нужно имя».", "g": "needs a name.”" }
+        ],
+        [
+          { "t": "«Некоторые вещи", "g": "“Some things" },
+          { "t": " только чувствуются.", "g": "are simply felt." },
+          { "t": " Как любовь.", "g": "Like love." },
+          { "t": " Как сон.", "g": "Like a dream." },
+          { "t": " Как звёздный свет».", "g": "Like starlight.”" }
+        ],
+        [
+          { "t": "«Без имени,", "g": "“Without a name," },
+          { "t": " разве тебе не страшно,", "g": "do you not fear" },
+          { "t": " что люди забудут тебя?»", "g": "people will forget you?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "Ветер улыбнулся.", "g": "The wind smiled." },
+          { "t": " «Быть забытым тоже хорошо.", "g": "“To be forgotten is also fine." },
+          { "t": " Когда я прохожу,", "g": "When I pass," },
+          { "t": " волосы людей", "g": "people’s hair" },
+          { "t": " шевелятся на мгновение.", "g": "stirs for a moment." },
+          { "t": " Этого достаточно».", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "Ханыль закрыл глаза.", "g": "Haneul closed his eyes." },
+          { "t": " Ветер коснулся его лица", "g": "The wind brushed his face" },
+          { "t": " мягко и исчез.", "g": "softly and was gone." },
+          { "t": " Он понял, что некоторые тайны", "g": "He understood that some secrets" },
+          { "t": " могут жить без имени.", "g": "can live without a name at all." },
+          { "t": " И пошёл дальше своей дорогой.", "g": "And he went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 6 — Ночная птица",
+      "paragraphs": [
+        [
+          { "t": "Солнце медленно садилось на западе.", "g": "The sun set slowly in the west." },
+          { "t": " Небо начало темнеть,", "g": "The sky began to darken," },
+          { "t": " и звёзды появлялись одна за другой.", "g": "and the stars rose one by one." }
+        ],
+        [
+          { "t": "На ветке", "g": "On a branch" },
+          { "t": " он увидел маленькую птицу.", "g": "he saw a small bird." },
+          { "t": " Она была чёрной, как ночное небо.", "g": "It was as black as the night sky." },
+          { "t": " «Здравствуй»,", "g": "“Hello.”" },
+          { "t": " поприветствовал Ханыль.", "g": "Haneul greeted it." },
+          { "t": " Птица мягко ответила.", "g": "The bird answered gently." },
+          { "t": " «Здравствуй, дитя».", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "«Почему ты ещё", "g": "“Why are you still" },
+          { "t": " не спишь так поздно?»", "g": "awake so late?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Я пою ночью»,", "g": "“I sing at night,”" },
+          { "t": " сказала птица.", "g": "the bird said." },
+          { "t": " «Когда дневные птицы спят,", "g": "“When the day birds sleep," },
+          { "t": " я бодрствую».", "g": "I am awake.”" }
+        ],
+        [
+          { "t": "«Почему петь ночью?»", "g": "“Why sing at night?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Днём шумно.", "g": "“The day is noisy." },
+          { "t": " Моя песня печальна.", "g": "My song is sad." },
+          { "t": " Если бы я пела днём,", "g": "If I sang in the day," },
+          { "t": " никто бы не слушал».", "g": "no one would listen.”" }
+        ],
+        [
+          { "t": "«Твоя песня печальна?»", "g": "“Your song is sad?”" },
+          { "t": " «Да»,", "g": "“Yes,”" },
+          { "t": " сказала птица.", "g": "the bird said." },
+          { "t": " «Но печаль тоже", "g": "“But sadness too" },
+          { "t": " прекрасна».", "g": "is something beautiful.”" }
+        ],
+        [
+          { "t": "«Как может печаль быть прекрасной?»", "g": "“How can sadness be beautiful?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " Птица заговорила мягко.", "g": "The bird spoke softly." },
+          { "t": " «Сердце, в котором только радость,", "g": "“A heart with only joy" },
+          { "t": " не глубоко.", "g": "is not deep." },
+          { "t": " Печаль делает сердце глубоким.", "g": "Sadness makes the heart deep." },
+          { "t": " И в глубоком сердце", "g": "And in a deep heart" },
+          { "t": " больше любви помещается».", "g": "more love can fit.”" }
+        ],
+        [
+          { "t": "Птица начала петь.", "g": "The bird began to sing." },
+          { "t": " Песня была печальной", "g": "The song was sad" },
+          { "t": " и текла медленно.", "g": "and flowed slowly." },
+          { "t": " Но в этой печали", "g": "Yet within that sadness" },
+          { "t": " был тёплый свет.", "g": "there was a warm light." }
+        ],
+        [
+          { "t": "Ханыль сидел неподвижно", "g": "Haneul sat still" },
+          { "t": " и слушал песню.", "g": "and listened to the song." },
+          { "t": " Его сердце стало немного печальным.", "g": "His heart grew a little sad." },
+          { "t": " Но в то же время — глубже.", "g": "But at the same time, deeper." },
+          { "t": " Когда песня закончилась,", "g": "When the song ended," },
+          { "t": " птица тихо исчезла.", "g": "the bird quietly vanished." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 7 — Заблудившийся лис",
+      "paragraphs": [
+        [
+          { "t": "Ночь стала глубокой.", "g": "The night grew deep." },
+          { "t": " Ханыль шёл через маленький лес.", "g": "Haneul walked through a small forest." },
+          { "t": " Свет фонарика", "g": "The lantern’s light" },
+          { "t": " лился между листьями.", "g": "flowed between the leaves." }
+        ],
+        [
+          { "t": "Тогда он услышал тихий плач.", "g": "Then he heard a small crying sound." },
+          { "t": " Он остановился.", "g": "He stopped." },
+          { "t": " И медленно", "g": "And slowly" },
+          { "t": " пошёл за звуком.", "g": "followed the sound." }
+        ],
+        [
+          { "t": "За большим деревом", "g": "Behind a great tree," },
+          { "t": " был маленький лис.", "g": "there was a small fox." },
+          { "t": " Лис выглядел одиноким.", "g": "The fox looked lonely." },
+          { "t": " «Почему ты плачешь?»", "g": "“Why are you crying?”" },
+          { "t": " мягко спросил Ханыль.", "g": "Haneul asked gently." }
+        ],
+        [
+          { "t": "Лис поднял большие глаза.", "g": "The fox looked up with big eyes." },
+          { "t": " «Я заблудился.", "g": "“I am lost." },
+          { "t": " Я не могу найти дорогу домой».", "g": "I cannot find the way home.”" },
+          { "t": " «Где ты живёшь?»", "g": "“Where do you live?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «За горой.", "g": "“Beyond the mountain." },
+          { "t": " Мама ждёт меня там».", "g": "My mother is waiting there.”" }
+        ],
+        [
+          { "t": "Ханыль подумал немного.", "g": "Haneul thought for a moment." },
+          { "t": " Он сам не знал своей дороги.", "g": "He did not know his own way either." },
+          { "t": " Но он хотел помочь лису.", "g": "Still, he wanted to help the fox." },
+          { "t": " «Я пойду с тобой.", "g": "“I will go with you." },
+          { "t": " Вместе мы найдём дорогу».", "g": "Together let us find the way.”" }
+        ],
+        [
+          { "t": "Лицо лиса просветлело.", "g": "The fox’s face brightened." },
+          { "t": " Двое друзей пошли вместе.", "g": "The two friends walked together." },
+          { "t": " Ханыль нёс фонарик,", "g": "Haneul held the lantern," },
+          { "t": " а лис шёл рядом с ним.", "g": "and the fox walked beside him." }
+        ],
+        [
+          { "t": "Под звёздным светом", "g": "Under the starlight" },
+          { "t": " они поднимались на гору.", "g": "they climbed the mountain." },
+          { "t": " По пути лис", "g": "On the way, the fox" },
+          { "t": " увидел знакомое дерево.", "g": "saw a familiar tree." },
+          { "t": " «Я знаю это место!»", "g": "“I know this place!”" },
+          { "t": " крикнул лис.", "g": "the fox cried." },
+          { "t": " «Сюда!»", "g": "“This way!”" }
+        ],
+        [
+          { "t": "Скоро они", "g": "Soon they" },
+          { "t": " пришли к маленькой норе.", "g": "reached a small den." },
+          { "t": " Мама-лиса", "g": "The mother fox" },
+          { "t": " ждала там.", "g": "was waiting there." },
+          { "t": " Маленький лис побежал к маме.", "g": "The little fox ran to its mother." }
+        ],
+        [
+          { "t": "Мама-лиса поблагодарила Ханыля.", "g": "The mother fox thanked Haneul." },
+          { "t": " «Спасибо, дитя.", "g": "“Thank you, child." },
+          { "t": " Ты привёл нашего малыша", "g": "You brought our little one" },
+          { "t": " домой».", "g": "home to us.”" },
+          { "t": " Маленький лис сказал.", "g": "The little fox said." },
+          { "t": " «Спасибо.", "g": "“Thank you." },
+          { "t": " Благодаря тебе я дома».", "g": "Because of you, I am home.”" }
+        ],
+        [
+          { "t": "Ханыль улыбнулся.", "g": "Haneul smiled." },
+          { "t": " В тот момент", "g": "In that moment," },
+          { "t": " он почувствовал теплоту", "g": "he felt a warmth" },
+          { "t": " внутри своего сердца.", "g": "inside his heart." }
+        ],
+        [
+          { "t": "«Но запомни и это»,", "g": "“But remember this too.”" },
+          { "t": " сказал лис.", "g": "the fox said." },
+          { "t": " «Когда ты помогаешь другому,", "g": "“When you help another," },
+          { "t": " ты сам тоже", "g": "you yourself also" },
+          { "t": " находишь свою дорогу».", "g": "find your own way.”" }
+        ],
+        [
+          { "t": "Ханыль запечатлел эти слова в своём сердце.", "g": "Haneul wrote those words on his heart." },
+          { "t": " И отправился по новой дороге.", "g": "And he set out on a new path." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 8 — Зеркало луны",
+      "paragraphs": [
+        [
+          { "t": "Спускаясь с горы,", "g": "When he came down the mountain," },
+          { "t": " Ханыль увидел маленький круглый пруд.", "g": "Haneul saw a small round pond." },
+          { "t": " Пруд совсем не двигался.", "g": "The pond did not move at all." },
+          { "t": " На его поверхности луна", "g": "On its surface the moon" },
+          { "t": " отражалась полностью.", "g": "was reflected fully." }
+        ],
+        [
+          { "t": "Ханыль опустился на колени у пруда.", "g": "Haneul knelt beside the pond." },
+          { "t": " Луна была так прекрасна.", "g": "The moon was so beautiful." },
+          { "t": " Казалось, что настоящая луна", "g": "It seemed as if the real moon" },
+          { "t": " жила внутри пруда.", "g": "lived inside the pond." }
+        ],
+        [
+          { "t": "Ханыль протянул руку.", "g": "Haneul reached out his hand." },
+          { "t": " Он хотел коснуться луны.", "g": "He wanted to touch the moon." },
+          { "t": " Но в момент, когда его рука коснулась воды,", "g": "But the moment his hand touched the water," },
+          { "t": " луна рассеялась.", "g": "the moon scattered." },
+          { "t": " Маленькие волны качнули пруд.", "g": "Small ripples shook the pond." },
+          { "t": " Луна исчезла.", "g": "The moon was gone." }
+        ],
+        [
+          { "t": "Ханыль почувствовал грусть.", "g": "Haneul felt sad." },
+          { "t": " Тогда мягкий голос заговорил.", "g": "Then a gentle voice spoke." },
+          { "t": " «Подожди, дитя».", "g": "“Wait, child.”" },
+          { "t": " Это был голос пруда.", "g": "It was the voice of the pond." },
+          { "t": " «Подожди, пока я снова не успокоюсь,", "g": "“Wait until I am still again," },
+          { "t": " и ты увидишь».", "g": "and you will see.”" }
+        ],
+        [
+          { "t": "Ханыль сидел тихо и ждал.", "g": "Haneul sat quietly and waited." },
+          { "t": " Время шло медленно.", "g": "Time passed slowly." },
+          { "t": " Волны успокоились.", "g": "The ripples grew calm." },
+          { "t": " И луна", "g": "And the moon" },
+          { "t": " снова появилась на пруду.", "g": "appeared again on the pond." },
+          { "t": " Ещё прекраснее, чем раньше.", "g": "Even more beautiful than before." }
+        ],
+        [
+          { "t": "Пруд сказал.", "g": "The pond said." },
+          { "t": " «Красота", "g": "“Beauty" },
+          { "t": " видна в тишине.", "g": "is seen in stillness." },
+          { "t": " Если попытаешься схватить её, она исчезнет».", "g": "If you try to grasp it, it disappears.”" }
+        ],
+        [
+          { "t": "«Тогда что мне делать?»", "g": "“Then what must I do?”" },
+          { "t": " спросил Ханыль.", "g": "Haneul asked." },
+          { "t": " «Просто смотри.", "g": "“Simply look." },
+          { "t": " Смотри тихо.", "g": "Look quietly." },
+          { "t": " Этого достаточно».", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "Всё ещё на коленях,", "g": "Still on his knees," },
+          { "t": " Ханыль смотрел на луну долгое время.", "g": "Haneul gazed at the moon for a long time." },
+          { "t": " Его сердце", "g": "His heart" },
+          { "t": " стало тихим, как пруд.", "g": "grew still like the pond." },
+          { "t": " Только тогда он", "g": "Only then did he" },
+          { "t": " увидел истинную красоту луны.", "g": "see the moon’s true beauty." }
+        ]
+      ]
+    },
+    {
+      "title": "Глава 9 — Возвращение домой",
+      "paragraphs": [
+        [
+          { "t": "Покидая пруд,", "g": "As he left the pond," },
+          { "t": " Ханыль посмотрел на свой фонарик.", "g": "Haneul looked at his lantern." },
+          { "t": " Его свет", "g": "Its light" },
+          { "t": " медленно угасал.", "g": "was slowly fading." },
+          { "t": " Но тепло оставалось прежним.", "g": "But its warmth was unchanged." }
+        ],
+        [
+          { "t": "«Теперь я встретил все семь тайн»,", "g": "“I have met all seven secrets now.”" },
+          { "t": " сказал Ханыль про себя.", "g": "Haneul said to himself." },
+          { "t": " Внезапно он", "g": "Suddenly he" },
+          { "t": " затосковал по своей бабушке.", "g": "missed his grandmother." },
+          { "t": " Он начал искать", "g": "He began to look for" },
+          { "t": " дорогу домой.", "g": "the way home." }
+        ],
+        [
+          { "t": "Но он не знал, куда идти.", "g": "But he did not know which way to go." },
+          { "t": " Дорога казалась бесконечной.", "g": "The path seemed endless." },
+          { "t": " Тогда мягкий ветер снова подул.", "g": "Then the gentle wind blew again." },
+          { "t": " «Иди сюда, дитя»,", "g": "“Come this way, child,”" },
+          { "t": " шепнул ветер.", "g": "the wind whispered." }
+        ],
+        [
+          { "t": "Ханыль пошёл за ветром.", "g": "Haneul followed the wind." },
+          { "t": " Через какое-то время", "g": "After a while," },
+          { "t": " он увидел знакомую сосну.", "g": "he saw a familiar pine tree." },
+          { "t": " Это был дом бабушки!", "g": "It was grandmother’s house!" },
+          { "t": " Ханыль побежал.", "g": "Haneul ran." },
+          { "t": " Бабушка у двери", "g": "His grandmother" },
+          { "t": " ждала его.", "g": "was waiting at the door." }
+        ],
+        [
+          { "t": "«Бабушка!»", "g": "“Grandmother!”" },
+          { "t": " крикнул Ханыль.", "g": "Haneul cried." },
+          { "t": " Она улыбнулась.", "g": "She smiled." },
+          { "t": " «С возвращением домой».", "g": "“Welcome home.”" },
+          { "t": " Ханыль вернул ей фонарик.", "g": "Haneul offered the lantern back to her." },
+          { "t": " «Бабушка, я встретил все семь тайн».", "g": "“Grandmother, I met all seven secrets.”" }
+        ],
+        [
+          { "t": "«Правда?»", "g": "“Truly?”" },
+          { "t": " спросила она.", "g": "she asked." },
+          { "t": " «И что ты узнал?»", "g": "“And what did you learn?”" },
+          { "t": " Ханыль подумал немного.", "g": "Haneul thought for a moment." }
+        ],
+        [
+          { "t": "Он вспомнил тысячелетнее дерево.", "g": "He remembered the thousand-year-old tree." },
+          { "t": " И реку, что забывает, и слушающий камень.", "g": "And the river that forgets, and the listening stone." },
+          { "t": " Безымянный ветер и ночную птицу.", "g": "The nameless wind, and the night-bird." },
+          { "t": " Заблудившегося лиса и зеркало луны.", "g": "The lost fox, and the moon’s mirror." }
+        ],
+        [
+          { "t": "«Бабушка», сказал он.", "g": "“Grandmother,” he said." },
+          { "t": " «Маленькие добрые дела длятся долго.", "g": "“Small kindnesses last a long time." },
+          { "t": " Некоторые чувства нужно отпустить.", "g": "Some feelings must be let go." },
+          { "t": " Слушать в тишине — это тоже любовь.", "g": "Listening quietly is also love." },
+          { "t": " Даже без имени", "g": "Even without a name," },
+          { "t": " некоторые вещи всё ещё живут.", "g": "some things still live." },
+          { "t": " Печаль тоже прекрасна.", "g": "Sadness too is beautiful." },
+          { "t": " Помогать другому —", "g": "Helping another" },
+          { "t": " значит помогать себе.", "g": "is helping yourself." },
+          { "t": " И красота", "g": "And beauty" },
+          { "t": " видна в тишине».", "g": "is seen in stillness.”" }
+        ],
+        [
+          { "t": "В глазах бабушки", "g": "In the grandmother’s eyes" },
+          { "t": " блестели маленькие слёзы.", "g": "small tears shone." },
+          { "t": " Она погладила волосы Ханыля.", "g": "She stroked Haneul’s hair." },
+          { "t": " «Молодец»,", "g": "“You have done well,”" },
+          { "t": " сказала она.", "g": "she said." },
+          { "t": " «Но, дитя моё,", "g": "“But, my child," },
+          { "t": " этот фонарик теперь твой».", "g": "this lantern is yours now.”" }
+        ],
+        [
+          { "t": "Ханыль удивлённо посмотрел на неё.", "g": "Haneul looked at her in surprise." },
+          { "t": " «Что ты имеешь в виду?»", "g": "“What do you mean?”" },
+          { "t": " Она мягко улыбнулась.", "g": "She smiled gently." },
+          { "t": " «Сначала фонарик", "g": "“At first, the lantern" },
+          { "t": " показывал тебе путь.", "g": "showed you the way." },
+          { "t": " Теперь это ты", "g": "Now it is you who" },
+          { "t": " несёшь этот свет в своём сердце.", "g": "carry that light in your heart." },
+          { "t": " Передай этот свет другим.", "g": "Pass that light on to others." },
+          { "t": " Это последняя тайна».", "g": "That is the last secret.”" }
+        ],
+        [
+          { "t": "Ханыль снова взял фонарик обеими руками.", "g": "Haneul took the lantern in both hands again." },
+          { "t": " Он снова засиял ярко.", "g": "It shone bright once more." },
+          { "t": " Как звезда.", "g": "Like a star." }
+        ],
+        [
+          { "t": "С той ночи и далее,", "g": "From that night onwards," },
+          { "t": " Ханыль начал делиться", "g": "Haneul began to share" },
+          { "t": " своими историями с детьми деревни.", "g": "his stories with the village children." },
+          { "t": " И фонарик,", "g": "And the lantern," },
+          { "t": " от одного сердца", "g": "from one heart" },
+          { "t": " к другому,", "g": "to another," },
+          { "t": " нёс свой свет дальше.", "g": "carried its light onward." }
+        ],
+        [
+          { "t": "И это история Звёздного Фонарика.", "g": "And that is the tale of the Star Lantern." }
+        ]
+      ]
+    }
+  ]
+}

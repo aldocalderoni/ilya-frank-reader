@@ -1,0 +1,674 @@
+{
+  "title": "La Linterna de Estrella",
+  "author": "Un cuento original",
+  "chapters": [
+    {
+      "title": "Capítulo 1 — La Estrella de la Abuela",
+      "paragraphs": [
+        [
+          { "t": "Érase una vez,", "g": "Once upon a time," },
+          { "t": " en un pequeño pueblo de montaña,", "g": "in a small mountain village," },
+          { "t": " vivía un niño llamado Haneul.", "g": "there lived a child named Haneul." },
+          { "t": " Haneul tenía siete años.", "g": "Haneul was seven years old." },
+          { "t": " Sus ojos eran negros,", "g": "His eyes were black," },
+          { "t": " y su corazón era profundo.", "g": "and his heart was deep." }
+        ],
+        [
+          { "t": "Haneul vivía con su abuela.", "g": "Haneul lived with his grandmother." },
+          { "t": " Su casa era pequeña y vieja.", "g": "Their house was small and old." },
+          { "t": " Delante de la casa, un gran pino", "g": "In front of the house, a large pine tree" },
+          { "t": " se erguía silenciosamente.", "g": "stood quietly." }
+        ],
+        [
+          { "t": "Una tarde de otoño,", "g": "One autumn evening," },
+          { "t": " cuando el viento se volvió frío,", "g": "when the wind grew cold," },
+          { "t": " la abuela llamó a Haneul.", "g": "the grandmother called Haneul." },
+          { "t": " «Niño mío, ven a sentarte a mi lado»,", "g": "“Child, come and sit beside me,”" },
+          { "t": " dijo ella suavemente.", "g": "she said softly." },
+          { "t": " Haneul se sentó junto a ella.", "g": "Haneul sat down next to her." }
+        ],
+        [
+          { "t": "«Haneul, ha llegado el momento", "g": "“Haneul, the time has come" },
+          { "t": " de que crezcas»,", "g": "for you to grow up,”" },
+          { "t": " dijo la abuela.", "g": "the grandmother said." },
+          { "t": " «Hay siete secretos en el mundo.", "g": "“There are seven secrets in the world." },
+          { "t": " Sólo cuando los hayas encontrado todos,", "g": "Only when you have met them all," },
+          { "t": " llegarás a ser verdaderamente humano».", "g": "do you become truly human.”" }
+        ],
+        [
+          { "t": "«¿Dónde están esos secretos?»", "g": "“Where are these secrets?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " La abuela sonrió", "g": "The grandmother smiled" },
+          { "t": " y sacó una pequeña linterna.", "g": "and brought out a small lantern." },
+          { "t": " Brillaba amarilla como una estrella.", "g": "It glowed yellow like a star." }
+        ],
+        [
+          { "t": "«Hace mucho tiempo,", "g": "“Long ago" },
+          { "t": " esta estrella cayó del cielo.", "g": "this star fell from the sky." },
+          { "t": " Si duermes sosteniéndola,", "g": "If you sleep holding it," },
+          { "t": " en tu sueño", "g": "in your dream" },
+          { "t": " te mostrará el camino.", "g": "it will show you the way." },
+          { "t": " Encuentra los siete secretos,", "g": "Meet the seven secrets," },
+          { "t": " y luego vuelve a casa».", "g": "and then return home.”" }
+        ],
+        [
+          { "t": "Haneul tomó la linterna con ambas manos.", "g": "Haneul took the lantern with both hands." },
+          { "t": " Era cálida y ligera.", "g": "It was warm and light." },
+          { "t": " Aquella noche,", "g": "That night," },
+          { "t": " Haneul se acostó a dormir.", "g": "Haneul lay down to sleep." },
+          { "t": " Junto a su almohada la linterna", "g": "By his pillow the lantern" },
+          { "t": " brillaba silenciosamente.", "g": "shone quietly." },
+          { "t": " Y en su sueño,", "g": "And in his dream," },
+          { "t": " comenzó un largo viaje.", "g": "a long journey began." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 2 — El Árbol Milenario",
+      "paragraphs": [
+        [
+          { "t": "Haneul estaba de pie en un campo verde.", "g": "Haneul stood in a green field." },
+          { "t": " El viento soplaba suavemente.", "g": "The wind blew gently." },
+          { "t": " Llevando la linterna,", "g": "Carrying the lantern," },
+          { "t": " caminó despacio.", "g": "he walked slowly." }
+        ],
+        [
+          { "t": "Después de caminar un rato,", "g": "After he had walked a while," },
+          { "t": " vio un gran árbol.", "g": "he saw a great tree." },
+          { "t": " Era muy alto.", "g": "It was very tall." },
+          { "t": " Su copa parecía tocar el cielo.", "g": "Its top seemed to touch the sky." }
+        ],
+        [
+          { "t": "«Hola, gran árbol»,", "g": "“Hello, great tree.”" },
+          { "t": " saludó Haneul.", "g": "Haneul greeted it." },
+          { "t": " El árbol respondió, agitando sus hojas.", "g": "The tree answered, shaking its leaves." },
+          { "t": " «Hola, pequeño niño.", "g": "“Hello, little child." },
+          { "t": " ¿Qué buscas?»", "g": "What are you looking for?”" }
+        ],
+        [
+          { "t": "«Estoy buscando un secreto.", "g": "“I am searching for a secret." },
+          { "t": " Mi abuela", "g": "My grandmother" },
+          { "t": " me dijo que encontrara", "g": "told me to meet" },
+          { "t": " siete secretos».", "g": "seven secrets.”" }
+        ],
+        [
+          { "t": "El árbol estuvo callado un momento.", "g": "The tree was quiet for a while." },
+          { "t": " Luego habló despacio.", "g": "Then it spoke slowly." },
+          { "t": " «He vivido aquí", "g": "“I have lived here" },
+          { "t": " durante mil años.", "g": "for a thousand years." },
+          { "t": " He visto a mucha gente».", "g": "I have seen many people.”" }
+        ],
+        [
+          { "t": "«¿Qué clase de gente has visto?»", "g": "“What kind of people have you seen?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " El árbol respondió suavemente.", "g": "The tree answered gently." }
+        ],
+        [
+          { "t": "«Algunas personas,", "g": "“Some people," },
+          { "t": " en los días calurosos,", "g": "on hot days," },
+          { "t": " me dieron agua.", "g": "gave me water." },
+          { "t": " Otras", "g": "Some" },
+          { "t": " se sentaron a mi sombra", "g": "sat in my shade" },
+          { "t": " y cantaron.", "g": "and sang." },
+          { "t": " Otras más", "g": "Some" },
+          { "t": " tocaron mis hojas", "g": "touched my leaves" },
+          { "t": " y sonrieron».", "g": "and smiled.”" }
+        ],
+        [
+          { "t": "«¿Esas pequeñas cosas son el secreto?»", "g": "“Are such small things the secret?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " El árbol asintió.", "g": "The tree nodded." }
+        ],
+        [
+          { "t": "«Una pequeña bondad", "g": "“A small kindness" },
+          { "t": " parece pequeña.", "g": "looks small." },
+          { "t": " Pero ella", "g": "But it" },
+          { "t": " dura mil años.", "g": "lasts a thousand years." },
+          { "t": " El viento olvida,", "g": "The wind forgets," },
+          { "t": " pero el árbol recuerda.", "g": "but the tree remembers." },
+          { "t": " El corazón humano es igual.", "g": "The human heart is the same." },
+          { "t": " La bondad más pequeña", "g": "The smallest kindness" },
+          { "t": " es la que perdura más tiempo».", "g": "stays the longest.”" }
+        ],
+        [
+          { "t": "Haneul agradeció al árbol", "g": "Haneul thanked the tree" },
+          { "t": " y reanudó su camino.", "g": "and went on his way." },
+          { "t": " En el campo", "g": "In the field" },
+          { "t": " pequeñas flores como pequeñas estrellas", "g": "small flowers like little stars" },
+          { "t": " estaban en flor.", "g": "were in bloom." },
+          { "t": " Tuvo cuidado", "g": "He took care" },
+          { "t": " de no pisarlas.", "g": "not to step on them." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 3 — El Río Que Olvida",
+      "paragraphs": [
+        [
+          { "t": "Haneul caminó largo rato.", "g": "Haneul walked for a long time." },
+          { "t": " Después llegó a un gran río.", "g": "Then he came to a great river." },
+          { "t": " El agua era azul y tranquila.", "g": "The water was blue and quiet." }
+        ],
+        [
+          { "t": "Se sentó a la orilla del río.", "g": "He sat down by the river." },
+          { "t": " Miró su rostro en el agua.", "g": "He looked at his face in the water." },
+          { "t": " Pero apenas su rostro apareció,", "g": "But as soon as his face appeared," },
+          { "t": " se desvaneció.", "g": "it vanished." }
+        ],
+        [
+          { "t": "«Qué extraño»,", "g": "“How strange.”" },
+          { "t": " dijo Haneul.", "g": "Haneul said." },
+          { "t": " Entonces el río habló.", "g": "Then the river spoke." },
+          { "t": " «Hola, pequeño niño.", "g": "“Hello, little child." },
+          { "t": " Soy el río que olvida».", "g": "I am the river that forgets.”" }
+        ],
+        [
+          { "t": "«¿Por qué olvidas?»", "g": "“Why do you forget?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " El río respondió mientras fluía despacio.", "g": "The river answered as it flowed slowly." },
+          { "t": " «Cada día", "g": "“Every day" },
+          { "t": " veo a mucha gente.", "g": "I see many people." },
+          { "t": " Gente alegre, gente triste,", "g": "Happy people, sad people," },
+          { "t": " y también gente enojada.", "g": "and angry people too." }
+        ],
+        [
+          { "t": "Algunos vienen llorando,", "g": "Some come crying," },
+          { "t": " y depositan su tristeza", "g": "and they lay" },
+          { "t": " sobre mi agua.", "g": "their sorrow on my water." },
+          { "t": " Otros vienen", "g": "Some come" },
+          { "t": " cargando odio", "g": "carrying hatred" },
+          { "t": " y lo arrojan dentro».", "g": "and throw it in.”" }
+        ],
+        [
+          { "t": "«¿Y esas tristezas y esos odios,", "g": "“And those sorrows and hatreds," },
+          { "t": " a dónde van todos?»", "g": "where do they all go?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "El río sonrió suavemente.", "g": "The river smiled softly." },
+          { "t": " «Los dejo fluir a todos.", "g": "“I let them all flow away." },
+          { "t": " Si los recordara,", "g": "If I remembered them," },
+          { "t": " me volvería tan pesado", "g": "I would grow so heavy" },
+          { "t": " que no podría fluir».", "g": "I could not flow.”" }
+        ],
+        [
+          { "t": "«¿Dónde está el mar?»", "g": "“Where is the sea?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Lejos de aquí.", "g": "“Far away." },
+          { "t": " Cuando llego a él,", "g": "When I reach it," },
+          { "t": " cada tristeza se hace pequeña", "g": "every sorrow grows small" },
+          { "t": " y desaparece».", "g": "and vanishes.”" }
+        ],
+        [
+          { "t": "«Las personas deberían ser iguales»,", "g": "“People should be the same.”" },
+          { "t": " dijo el río.", "g": "the river said." },
+          { "t": " «Algunos sentimientos", "g": "“Some feelings" },
+          { "t": " deben dejarse ir.", "g": "must be let go." },
+          { "t": " Si los aprietas fuerte,", "g": "If you hold them tight," },
+          { "t": " ellos", "g": "they will" },
+          { "t": " te volverán pesado».", "g": "weigh you down.”" }
+        ],
+        [
+          { "t": "Haneul lavó sus manos en el río.", "g": "Haneul washed his hands in the river." },
+          { "t": " Y sus pequeños enojos también", "g": "And his small angers too" },
+          { "t": " los dejó flotar sobre el agua.", "g": "he set adrift on the water." },
+          { "t": " Su corazón se sintió más ligero.", "g": "His heart felt lighter." },
+          { "t": " Agradeció al río", "g": "He thanked the river" },
+          { "t": " y reanudó su camino.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 4 — La Piedra Que Escucha",
+      "paragraphs": [
+        [
+          { "t": "Haneul cruzó el campo", "g": "Haneul crossed the field" },
+          { "t": " y subió una pequeña colina.", "g": "and climbed a small hill." },
+          { "t": " En la cima de la colina", "g": "On the hilltop" },
+          { "t": " una piedra gris", "g": "a grey stone" },
+          { "t": " estaba sentada en silencio.", "g": "sat quietly." }
+        ],
+        [
+          { "t": "Haneul se sentó a su lado.", "g": "Haneul sat down beside it." },
+          { "t": " «Hola, piedra».", "g": "“Hello, stone.”" },
+          { "t": " La piedra respondió despacio.", "g": "The stone answered slowly." },
+          { "t": " «Hola, niño».", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "«¿Qué haces?»", "g": "“What do you do?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Yo escucho»,", "g": "“I listen,”" },
+          { "t": " dijo la piedra.", "g": "the stone said." },
+          { "t": " «¿Qué escuchas?»", "g": "“What do you listen to?”" },
+          { "t": " «Los corazones de la gente».", "g": "“The hearts of people.”" }
+        ],
+        [
+          { "t": "La piedra comenzó su historia.", "g": "The stone began its story." },
+          { "t": " «Durante cientos de años", "g": "“For hundreds of years" },
+          { "t": " mucha gente", "g": "many people" },
+          { "t": " ha subido a esta colina.", "g": "have climbed this hill." },
+          { "t": " Algunos lloraron.", "g": "Some cried." },
+          { "t": " Algunos cantaron.", "g": "Some sang." },
+          { "t": " Algunos", "g": "Some" },
+          { "t": " contaron sus secretos", "g": "spoke their secrets" },
+          { "t": " en voz baja».", "g": "in soft voices.”" }
+        ],
+        [
+          { "t": "«¿No les respondiste?»", "g": "“Did you not answer them?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " La piedra dijo suavemente.", "g": "The stone said gently." },
+          { "t": " «Yo no hablé.", "g": "“I did not speak." },
+          { "t": " Sólo escuché.", "g": "I only listened." },
+          { "t": " Ese era el único regalo", "g": "That was the only gift" },
+          { "t": " que podía dar».", "g": "I had to give.”" }
+        ],
+        [
+          { "t": "«¿Por qué es eso un regalo?»", "g": "“Why is that a gift?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "La piedra dijo.", "g": "The stone said." },
+          { "t": " «Cuando una persona dice lo que tiene en el corazón,", "g": "“When a person speaks their heart," },
+          { "t": " deja una pesada carga.", "g": "they set down a heavy load." },
+          { "t": " Si alguien la escucha,", "g": "If someone is listening," },
+          { "t": " esa carga se hace más ligera.", "g": "that load grows lighter." },
+          { "t": " Sólo escuchando en silencio,", "g": "Simply by listening quietly," },
+          { "t": " ya das amor».", "g": "you give love.”" }
+        ],
+        [
+          { "t": "Haneul se quedó sentado en silencio un rato", "g": "Haneul sat quietly for a while" },
+          { "t": " y escuchó al viento.", "g": "and listened to the wind." },
+          { "t": " Y la voz de su propio corazón también", "g": "And his own heart’s voice too" },
+          { "t": " la escuchó.", "g": "he listened to." },
+          { "t": " Agradeció a la piedra", "g": "He thanked the stone" },
+          { "t": " y reanudó su camino.", "g": "and went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 5 — El Viento Sin Nombre",
+      "paragraphs": [
+        [
+          { "t": "Haneul entró en una vasta llanura.", "g": "Haneul stepped into a wide plain." },
+          { "t": " De pronto un viento suave", "g": "Suddenly a gentle wind" },
+          { "t": " lo envolvió.", "g": "wrapped around him." },
+          { "t": " «¿Quién eres?»", "g": "“Who are you?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Soy el viento».", "g": "“I am the wind.”" }
+        ],
+        [
+          { "t": "«¿Cómo te llamas, viento?»", "g": "“What is your name, wind?”" },
+          { "t": " El viento rió.", "g": "The wind laughed." },
+          { "t": " «No tengo nombre».", "g": "“I have no name.”" },
+          { "t": " «¿Por qué?»", "g": "“Why?”" },
+          { "t": " «Porque voy a todas partes.", "g": "“Because I go everywhere." },
+          { "t": " Si tuviera un nombre,", "g": "If I had a name," },
+          { "t": " estaría atado a un solo lugar».", "g": "I would be tied to one place.”" }
+        ],
+        [
+          { "t": "«Sin nombre, ¿no estás solo?»", "g": "“Without a name, are you not lonely?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " El viento habló suavemente.", "g": "The wind spoke softly." },
+          { "t": " «No estoy solo.", "g": "“I am not lonely." },
+          { "t": " Un nombre permite que otros te llamen.", "g": "A name lets others call you." },
+          { "t": " Pero no todo", "g": "But not everything" },
+          { "t": " necesita un nombre».", "g": "needs a name.”" }
+        ],
+        [
+          { "t": "«Algunas cosas", "g": "“Some things" },
+          { "t": " sólo se sienten.", "g": "are simply felt." },
+          { "t": " Como el amor.", "g": "Like love." },
+          { "t": " Como un sueño.", "g": "Like a dream." },
+          { "t": " Como la luz de las estrellas».", "g": "Like starlight.”" }
+        ],
+        [
+          { "t": "«Sin nombre,", "g": "“Without a name," },
+          { "t": " ¿no temes", "g": "do you not fear" },
+          { "t": " que la gente te olvide?»", "g": "people will forget you?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." }
+        ],
+        [
+          { "t": "El viento sonrió.", "g": "The wind smiled." },
+          { "t": " «Ser olvidado también está bien.", "g": "“To be forgotten is also fine." },
+          { "t": " Cuando paso,", "g": "When I pass," },
+          { "t": " los cabellos de la gente", "g": "people’s hair" },
+          { "t": " se mueven un instante.", "g": "stirs for a moment." },
+          { "t": " Eso es suficiente».", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "Haneul cerró los ojos.", "g": "Haneul closed his eyes." },
+          { "t": " El viento le rozó el rostro", "g": "The wind brushed his face" },
+          { "t": " suavemente y se fue.", "g": "softly and was gone." },
+          { "t": " Comprendió que algunos secretos", "g": "He understood that some secrets" },
+          { "t": " pueden vivir sin nombre alguno.", "g": "can live without a name at all." },
+          { "t": " Y reanudó su camino.", "g": "And he went on his way." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 6 — El Pájaro de la Noche",
+      "paragraphs": [
+        [
+          { "t": "El sol se puso despacio en el oeste.", "g": "The sun set slowly in the west." },
+          { "t": " El cielo comenzó a oscurecer,", "g": "The sky began to darken," },
+          { "t": " y las estrellas aparecieron una a una.", "g": "and the stars rose one by one." }
+        ],
+        [
+          { "t": "Sobre una rama", "g": "On a branch" },
+          { "t": " vio a un pajarito.", "g": "he saw a small bird." },
+          { "t": " Era negro como el cielo nocturno.", "g": "It was as black as the night sky." },
+          { "t": " «Hola»,", "g": "“Hello.”" },
+          { "t": " saludó Haneul.", "g": "Haneul greeted it." },
+          { "t": " El pájaro respondió suavemente.", "g": "The bird answered gently." },
+          { "t": " «Hola, niño».", "g": "“Hello, child.”" }
+        ],
+        [
+          { "t": "«¿Por qué estás todavía", "g": "“Why are you still" },
+          { "t": " despierto tan tarde?»", "g": "awake so late?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Yo canto de noche»,", "g": "“I sing at night,”" },
+          { "t": " dijo el pájaro.", "g": "the bird said." },
+          { "t": " «Cuando los pájaros del día duermen,", "g": "“When the day birds sleep," },
+          { "t": " yo estoy despierto».", "g": "I am awake.”" }
+        ],
+        [
+          { "t": "«¿Por qué cantar de noche?»", "g": "“Why sing at night?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «El día es ruidoso.", "g": "“The day is noisy." },
+          { "t": " Mi canto es triste.", "g": "My song is sad." },
+          { "t": " Si cantara de día,", "g": "If I sang in the day," },
+          { "t": " nadie escucharía».", "g": "no one would listen.”" }
+        ],
+        [
+          { "t": "«¿Tu canto es triste?»", "g": "“Your song is sad?”" },
+          { "t": " «Sí»,", "g": "“Yes,”" },
+          { "t": " dijo el pájaro.", "g": "the bird said." },
+          { "t": " «Pero la tristeza también", "g": "“But sadness too" },
+          { "t": " es algo hermoso».", "g": "is something beautiful.”" }
+        ],
+        [
+          { "t": "«¿Cómo puede ser hermosa la tristeza?»", "g": "“How can sadness be beautiful?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " El pájaro habló suavemente.", "g": "The bird spoke softly." },
+          { "t": " «Un corazón que sólo tiene alegría", "g": "“A heart with only joy" },
+          { "t": " no es profundo.", "g": "is not deep." },
+          { "t": " La tristeza hace profundo al corazón.", "g": "Sadness makes the heart deep." },
+          { "t": " Y en un corazón profundo", "g": "And in a deep heart" },
+          { "t": " cabe más amor».", "g": "more love can fit.”" }
+        ],
+        [
+          { "t": "El pájaro comenzó a cantar.", "g": "The bird began to sing." },
+          { "t": " La canción era triste", "g": "The song was sad" },
+          { "t": " y fluía despacio.", "g": "and flowed slowly." },
+          { "t": " Y, sin embargo, dentro de esa tristeza", "g": "Yet within that sadness" },
+          { "t": " había una luz cálida.", "g": "there was a warm light." }
+        ],
+        [
+          { "t": "Haneul se quedó quieto", "g": "Haneul sat still" },
+          { "t": " y escuchó la canción.", "g": "and listened to the song." },
+          { "t": " Su corazón se entristeció un poco.", "g": "His heart grew a little sad." },
+          { "t": " Pero al mismo tiempo, se hizo más profundo.", "g": "But at the same time, deeper." },
+          { "t": " Cuando terminó la canción,", "g": "When the song ended," },
+          { "t": " el pájaro desapareció en silencio.", "g": "the bird quietly vanished." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 7 — El Zorro Perdido",
+      "paragraphs": [
+        [
+          { "t": "La noche se hizo profunda.", "g": "The night grew deep." },
+          { "t": " Haneul cruzó un pequeño bosque.", "g": "Haneul walked through a small forest." },
+          { "t": " La luz de la linterna", "g": "The lantern’s light" },
+          { "t": " fluía entre las hojas.", "g": "flowed between the leaves." }
+        ],
+        [
+          { "t": "Entonces escuchó un pequeño llanto.", "g": "Then he heard a small crying sound." },
+          { "t": " Se detuvo.", "g": "He stopped." },
+          { "t": " Y despacio", "g": "And slowly" },
+          { "t": " siguió el sonido.", "g": "followed the sound." }
+        ],
+        [
+          { "t": "Detrás de un gran árbol,", "g": "Behind a great tree," },
+          { "t": " había un pequeño zorro.", "g": "there was a small fox." },
+          { "t": " El zorro parecía solitario.", "g": "The fox looked lonely." },
+          { "t": " «¿Por qué lloras?»", "g": "“Why are you crying?”" },
+          { "t": " preguntó Haneul suavemente.", "g": "Haneul asked gently." }
+        ],
+        [
+          { "t": "El zorro alzó sus grandes ojos.", "g": "The fox looked up with big eyes." },
+          { "t": " «Estoy perdido.", "g": "“I am lost." },
+          { "t": " No puedo encontrar el camino a casa».", "g": "I cannot find the way home.”" },
+          { "t": " «¿Dónde vives?»", "g": "“Where do you live?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Más allá de la montaña.", "g": "“Beyond the mountain." },
+          { "t": " Mi madre me espera allí».", "g": "My mother is waiting there.”" }
+        ],
+        [
+          { "t": "Haneul pensó un momento.", "g": "Haneul thought for a moment." },
+          { "t": " Él tampoco conocía su propio camino.", "g": "He did not know his own way either." },
+          { "t": " Aun así, quería ayudar al zorro.", "g": "Still, he wanted to help the fox." },
+          { "t": " «Iré contigo.", "g": "“I will go with you." },
+          { "t": " Juntos encontremos el camino».", "g": "Together let us find the way.”" }
+        ],
+        [
+          { "t": "El rostro del zorro se iluminó.", "g": "The fox’s face brightened." },
+          { "t": " Los dos amigos caminaron juntos.", "g": "The two friends walked together." },
+          { "t": " Haneul llevaba la linterna,", "g": "Haneul held the lantern," },
+          { "t": " y el zorro caminaba a su lado.", "g": "and the fox walked beside him." }
+        ],
+        [
+          { "t": "Bajo la luz de las estrellas", "g": "Under the starlight" },
+          { "t": " subieron la montaña.", "g": "they climbed the mountain." },
+          { "t": " En el camino, el zorro", "g": "On the way, the fox" },
+          { "t": " vio un árbol familiar.", "g": "saw a familiar tree." },
+          { "t": " «¡Conozco este lugar!»", "g": "“I know this place!”" },
+          { "t": " gritó el zorro.", "g": "the fox cried." },
+          { "t": " «¡Por aquí!»", "g": "“This way!”" }
+        ],
+        [
+          { "t": "Pronto", "g": "Soon they" },
+          { "t": " llegaron a una pequeña madriguera.", "g": "reached a small den." },
+          { "t": " La madre zorro", "g": "The mother fox" },
+          { "t": " estaba esperando allí.", "g": "was waiting there." },
+          { "t": " El pequeño zorro corrió hacia su madre.", "g": "The little fox ran to its mother." }
+        ],
+        [
+          { "t": "La madre zorro agradeció a Haneul.", "g": "The mother fox thanked Haneul." },
+          { "t": " «Gracias, niño.", "g": "“Thank you, child." },
+          { "t": " Has traído a nuestro pequeño", "g": "You brought our little one" },
+          { "t": " a casa».", "g": "home to us.”" },
+          { "t": " El pequeño zorro dijo.", "g": "The little fox said." },
+          { "t": " «Gracias.", "g": "“Thank you." },
+          { "t": " Gracias a ti, estoy en casa».", "g": "Because of you, I am home.”" }
+        ],
+        [
+          { "t": "Haneul sonrió.", "g": "Haneul smiled." },
+          { "t": " En aquel momento,", "g": "In that moment," },
+          { "t": " sintió una calidez", "g": "he felt a warmth" },
+          { "t": " dentro de su corazón.", "g": "inside his heart." }
+        ],
+        [
+          { "t": "«Pero recuerda esto también»,", "g": "“But remember this too.”" },
+          { "t": " dijo el zorro.", "g": "the fox said." },
+          { "t": " «Cuando ayudas a otro,", "g": "“When you help another," },
+          { "t": " tú mismo también", "g": "you yourself also" },
+          { "t": " encuentras tu propio camino».", "g": "find your own way.”" }
+        ],
+        [
+          { "t": "Haneul grabó esas palabras en su corazón.", "g": "Haneul wrote those words on his heart." },
+          { "t": " Y emprendió un nuevo camino.", "g": "And he set out on a new path." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 8 — El Espejo de la Luna",
+      "paragraphs": [
+        [
+          { "t": "Al bajar de la montaña,", "g": "When he came down the mountain," },
+          { "t": " Haneul vio un pequeño estanque redondo.", "g": "Haneul saw a small round pond." },
+          { "t": " El estanque no se movía en absoluto.", "g": "The pond did not move at all." },
+          { "t": " Sobre su superficie la luna", "g": "On its surface the moon" },
+          { "t": " se reflejaba por entero.", "g": "was reflected fully." }
+        ],
+        [
+          { "t": "Haneul se arrodilló junto al estanque.", "g": "Haneul knelt beside the pond." },
+          { "t": " La luna era tan hermosa.", "g": "The moon was so beautiful." },
+          { "t": " Parecía como si la verdadera luna", "g": "It seemed as if the real moon" },
+          { "t": " viviera dentro del estanque.", "g": "lived inside the pond." }
+        ],
+        [
+          { "t": "Haneul extendió la mano.", "g": "Haneul reached out his hand." },
+          { "t": " Quería tocar la luna.", "g": "He wanted to touch the moon." },
+          { "t": " Pero en el momento en que su mano tocó el agua,", "g": "But the moment his hand touched the water," },
+          { "t": " la luna se dispersó.", "g": "the moon scattered." },
+          { "t": " Pequeñas ondas sacudieron el estanque.", "g": "Small ripples shook the pond." },
+          { "t": " La luna había desaparecido.", "g": "The moon was gone." }
+        ],
+        [
+          { "t": "Haneul se sintió triste.", "g": "Haneul felt sad." },
+          { "t": " Entonces una voz suave habló.", "g": "Then a gentle voice spoke." },
+          { "t": " «Espera, niño».", "g": "“Wait, child.”" },
+          { "t": " Era la voz del estanque.", "g": "It was the voice of the pond." },
+          { "t": " «Espera hasta que esté quieto otra vez,", "g": "“Wait until I am still again," },
+          { "t": " y verás».", "g": "and you will see.”" }
+        ],
+        [
+          { "t": "Haneul se quedó sentado en silencio y esperó.", "g": "Haneul sat quietly and waited." },
+          { "t": " El tiempo pasó despacio.", "g": "Time passed slowly." },
+          { "t": " Las ondas se calmaron.", "g": "The ripples grew calm." },
+          { "t": " Y la luna", "g": "And the moon" },
+          { "t": " volvió a aparecer sobre el estanque.", "g": "appeared again on the pond." },
+          { "t": " Aún más hermosa que antes.", "g": "Even more beautiful than before." }
+        ],
+        [
+          { "t": "El estanque dijo.", "g": "The pond said." },
+          { "t": " «La belleza", "g": "“Beauty" },
+          { "t": " se ve en la quietud.", "g": "is seen in stillness." },
+          { "t": " Si intentas atraparla, desaparece».", "g": "If you try to grasp it, it disappears.”" }
+        ],
+        [
+          { "t": "«Entonces, ¿qué debo hacer?»", "g": "“Then what must I do?”" },
+          { "t": " preguntó Haneul.", "g": "Haneul asked." },
+          { "t": " «Simplemente mira.", "g": "“Simply look." },
+          { "t": " Mira en silencio.", "g": "Look quietly." },
+          { "t": " Eso es suficiente».", "g": "That is enough.”" }
+        ],
+        [
+          { "t": "Aún de rodillas,", "g": "Still on his knees," },
+          { "t": " Haneul contempló la luna largo rato.", "g": "Haneul gazed at the moon for a long time." },
+          { "t": " Su corazón", "g": "His heart" },
+          { "t": " se aquietó como el estanque.", "g": "grew still like the pond." },
+          { "t": " Sólo entonces", "g": "Only then did he" },
+          { "t": " vio la verdadera belleza de la luna.", "g": "see the moon’s true beauty." }
+        ]
+      ]
+    },
+    {
+      "title": "Capítulo 9 — El Regreso",
+      "paragraphs": [
+        [
+          { "t": "Al dejar el estanque,", "g": "As he left the pond," },
+          { "t": " Haneul miró su linterna.", "g": "Haneul looked at his lantern." },
+          { "t": " Su luz", "g": "Its light" },
+          { "t": " se desvanecía despacio.", "g": "was slowly fading." },
+          { "t": " Pero su calidez seguía igual.", "g": "But its warmth was unchanged." }
+        ],
+        [
+          { "t": "«Ahora he encontrado los siete secretos»,", "g": "“I have met all seven secrets now.”" },
+          { "t": " se dijo Haneul.", "g": "Haneul said to himself." },
+          { "t": " De pronto,", "g": "Suddenly he" },
+          { "t": " echó de menos a su abuela.", "g": "missed his grandmother." },
+          { "t": " Comenzó a buscar", "g": "He began to look for" },
+          { "t": " el camino a casa.", "g": "the way home." }
+        ],
+        [
+          { "t": "Pero no sabía por dónde ir.", "g": "But he did not know which way to go." },
+          { "t": " El camino parecía no tener fin.", "g": "The path seemed endless." },
+          { "t": " Entonces el viento suave sopló de nuevo.", "g": "Then the gentle wind blew again." },
+          { "t": " «Ven por aquí, niño»,", "g": "“Come this way, child,”" },
+          { "t": " susurró el viento.", "g": "the wind whispered." }
+        ],
+        [
+          { "t": "Haneul siguió al viento.", "g": "Haneul followed the wind." },
+          { "t": " Después de un rato,", "g": "After a while," },
+          { "t": " vio un pino familiar.", "g": "he saw a familiar pine tree." },
+          { "t": " ¡Era la casa de su abuela!", "g": "It was grandmother’s house!" },
+          { "t": " Haneul corrió.", "g": "Haneul ran." },
+          { "t": " Su abuela", "g": "His grandmother" },
+          { "t": " lo esperaba en la puerta.", "g": "was waiting at the door." }
+        ],
+        [
+          { "t": "«¡Abuela!»", "g": "“Grandmother!”" },
+          { "t": " gritó Haneul.", "g": "Haneul cried." },
+          { "t": " Ella sonrió.", "g": "She smiled." },
+          { "t": " «Bienvenido a casa».", "g": "“Welcome home.”" },
+          { "t": " Haneul le devolvió la linterna.", "g": "Haneul offered the lantern back to her." },
+          { "t": " «Abuela, encontré los siete secretos».", "g": "“Grandmother, I met all seven secrets.”" }
+        ],
+        [
+          { "t": "«¿De verdad?»", "g": "“Truly?”" },
+          { "t": " preguntó ella.", "g": "she asked." },
+          { "t": " «¿Y qué aprendiste?»", "g": "“And what did you learn?”" },
+          { "t": " Haneul pensó un momento.", "g": "Haneul thought for a moment." }
+        ],
+        [
+          { "t": "Recordó al árbol milenario.", "g": "He remembered the thousand-year-old tree." },
+          { "t": " Y al río que olvida, y a la piedra que escucha.", "g": "And the river that forgets, and the listening stone." },
+          { "t": " Al viento sin nombre, y al pájaro de la noche.", "g": "The nameless wind, and the night-bird." },
+          { "t": " Al zorro perdido, y al espejo de la luna.", "g": "The lost fox, and the moon’s mirror." }
+        ],
+        [
+          { "t": "«Abuela», dijo.", "g": "“Grandmother,” he said." },
+          { "t": " «Las pequeñas bondades duran mucho tiempo.", "g": "“Small kindnesses last a long time." },
+          { "t": " Algunos sentimientos deben dejarse ir.", "g": "Some feelings must be let go." },
+          { "t": " Escuchar en silencio también es amor.", "g": "Listening quietly is also love." },
+          { "t": " Aun sin nombre,", "g": "Even without a name," },
+          { "t": " algunas cosas siguen viviendo.", "g": "some things still live." },
+          { "t": " La tristeza también es hermosa.", "g": "Sadness too is beautiful." },
+          { "t": " Ayudar a otro", "g": "Helping another" },
+          { "t": " es ayudarse a sí mismo.", "g": "is helping yourself." },
+          { "t": " Y la belleza", "g": "And beauty" },
+          { "t": " se ve en la quietud».", "g": "is seen in stillness.”" }
+        ],
+        [
+          { "t": "En los ojos de la abuela", "g": "In the grandmother’s eyes" },
+          { "t": " brillaron pequeñas lágrimas.", "g": "small tears shone." },
+          { "t": " Acarició el cabello de Haneul.", "g": "She stroked Haneul’s hair." },
+          { "t": " «Has hecho bien»,", "g": "“You have done well,”" },
+          { "t": " dijo ella.", "g": "she said." },
+          { "t": " «Pero, mi niño,", "g": "“But, my child," },
+          { "t": " esta linterna es ahora tuya».", "g": "this lantern is yours now.”" }
+        ],
+        [
+          { "t": "Haneul la miró sorprendido.", "g": "Haneul looked at her in surprise." },
+          { "t": " «¿Qué quieres decir?»", "g": "“What do you mean?”" },
+          { "t": " Ella sonrió suavemente.", "g": "She smiled gently." },
+          { "t": " «Al principio, la linterna", "g": "“At first, the lantern" },
+          { "t": " te mostraba el camino.", "g": "showed you the way." },
+          { "t": " Ahora eres tú quien", "g": "Now it is you who" },
+          { "t": " lleva esa luz en tu corazón.", "g": "carry that light in your heart." },
+          { "t": " Pasa esa luz a los demás.", "g": "Pass that light on to others." },
+          { "t": " Ese es el último secreto».", "g": "That is the last secret.”" }
+        ],
+        [
+          { "t": "Haneul tomó la linterna otra vez con ambas manos.", "g": "Haneul took the lantern in both hands again." },
+          { "t": " Volvió a brillar con fuerza.", "g": "It shone bright once more." },
+          { "t": " Como una estrella.", "g": "Like a star." }
+        ],
+        [
+          { "t": "Desde aquella noche en adelante,", "g": "From that night onwards," },
+          { "t": " Haneul comenzó a compartir", "g": "Haneul began to share" },
+          { "t": " sus historias con los niños del pueblo.", "g": "his stories with the village children." },
+          { "t": " Y la linterna,", "g": "And the lantern," },
+          { "t": " de un corazón", "g": "from one heart" },
+          { "t": " a otro,", "g": "to another," },
+          { "t": " llevó su luz adelante.", "g": "carried its light onward." }
+        ],
+        [
+          { "t": "Y esa es la historia de la Linterna de Estrella.", "g": "And that is the tale of the Star Lantern." }
+        ]
+      ]
+    }
+  ]
+}
