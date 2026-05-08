@@ -171,6 +171,74 @@ body::before {
   margin-bottom: 28px;
   padding-bottom: 18px;
   border-bottom: 1px solid var(--rule);
+  position: relative;
+}
+
+/* Story picker (only shown when there's more than one story) */
+.story-picker-btn {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: none;
+  padding: 4px 10px;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+  border-radius: 6px;
+  transition: background 140ms ease;
+}
+.story-picker-btn:hover {
+  background: rgba(232, 196, 107, 0.10);
+}
+.story-picker-chev {
+  font-size: 0.5em;
+  color: var(--gloss);
+  transform: translateY(-0.25em);
+  transition: transform 160ms ease;
+}
+.story-picker-btn[aria-expanded="true"] .story-picker-chev {
+  transform: translateY(-0.05em) rotate(180deg);
+}
+
+.story-list {
+  position: absolute;
+  top: calc(100% - 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid rgba(232, 216, 178, 0.14);
+  border-radius: 6px;
+  box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.6);
+  z-index: 30;
+  min-width: 280px;
+  max-width: min(90vw, 520px);
+  text-align: left;
+}
+.story-list-item {
+  display: block;
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  font-family: var(--serif);
+  font-size: 16px;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  border-radius: 4px;
+  line-height: 1.35;
+}
+.story-list-item:hover {
+  background: rgba(232, 196, 107, 0.14);
+}
+.story-list-item.active {
+  background: rgba(232, 196, 107, 0.22);
+  font-weight: 500;
 }
 .book-title {
   font-family: var(--serif);

@@ -1,0 +1,12 @@
+{
+  "stories": [
+    {
+      "folder": "The Star Lantern",
+      "languages": ["en", "fr", "es", "ru", "ko", "ja"]
+    },
+    {
+      "folder": "The Prisoner's Dilemma and the Cunning of Foxes",
+      "languages": ["en"]
+    }
+  ]
+}

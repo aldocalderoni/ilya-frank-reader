@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { LANGUAGES, loadBook } from './data.js';
+import { LANGUAGES, loadBook, loadManifest } from './data.js';
 
 // Parse inline ruby markup like "[漢字|かんじ]" into React nodes.
 // When showFurigana is false, the markup collapses to just the base kanji.
@@ -49,10 +49,13 @@ function Paragraph({ paragraph, showGloss, showFurigana }) {
 }
 
 export default function App() {
+  const [stories, setStories] = useState([]);
+  const [storyFolder, setStoryFolder] = useState('');
+  const [storyOpen, setStoryOpen] = useState(false);
   const [lang, setLang] = useState('fr');
   const [book, setBook] = useState(null);
   const [error, setError] = useState(null);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
   const [showGloss, setShowGloss] = useState(true);
   const [showFurigana, setShowFurigana] = useState(true);
   const [chapterIdx, setChapterIdx] = useState(0);
@@ -64,20 +67,68 @@ export default function App() {
   );
   const isMother = lang === 'en';
 
+  const currentStory = useMemo(
+    () => stories.find(s => s.folder === storyFolder),
+    [stories, storyFolder]
+  );
+  const availableLanguages = useMemo(
+    () => currentStory
+      ? LANGUAGES.filter(l => currentStory.languages.includes(l.code))
+      : LANGUAGES,
+    [currentStory]
+  );
+
+  // Load the story manifest once on mount.
   useEffect(() => {
+    let cancelled = false;
+    loadManifest()
+      .then(s => {
+        if (cancelled) return;
+        setStories(s);
+        if (s.length === 0) {
+          setLoading(false);
+          return;
+        }
+        const first = s[0];
+        if (!first.languages.includes(lang)) {
+          setLang(first.languages.includes('en') ? 'en' : first.languages[0]);
+        }
+        setStoryFolder(first.folder);
+      })
+      .catch(err => {
+        if (cancelled) return;
+        setError(err.message);
+        setLoading(false);
+      });
+    return () => { cancelled = true; };
+  }, []);
+
+  // Load the book whenever the active story or language changes.
+  useEffect(() => {
+    if (!storyFolder) return;
     let cancelled = false;
     setLoading(true);
     setError(null);
     setBook(null);
-    loadBook(lang)
+    loadBook(storyFolder, lang)
       .then(b => { if (!cancelled) { setBook(b); setChapterIdx(0); } })
       .catch(err => { if (!cancelled) setError(err.message); })
       .finally(() => { if (!cancelled) setLoading(false); });
     return () => { cancelled = true; };
-  }, [lang]);
+  }, [storyFolder, lang]);
 
   const chapter = book?.chapters?.[chapterIdx];
   const totalChapters = book?.chapters?.length ?? 0;
+
+  const pickStory = (folder) => {
+    const story = stories.find(s => s.folder === folder);
+    if (!story) return;
+    if (!story.languages.includes(lang)) {
+      setLang(story.languages.includes('en') ? 'en' : story.languages[0]);
+    }
+    setStoryFolder(folder);
+    setStoryOpen(false);
+  };
 
   return (
     <div className={`app font-${langMeta.font}`}>
@@ -87,7 +138,7 @@ export default function App() {
           <span className="brand-text">Ilya Frank Reader</span>
         </div>
         <nav className="lang-nav" aria-label="Language">
-          {LANGUAGES.map(l => (
+          {availableLanguages.map(l => (
             <button
               key={l.code}
               className={`lang-pill ${l.code === lang ? 'active' : ''}`}
@@ -116,7 +167,37 @@ export default function App() {
         {book && chapter && (
           <>
             <section className="title-block">
-              <h1 className="book-title">{renderRuby(book.title, lang === 'ja' && showFurigana)}</h1>
+              <h1 className="book-title">
+                {stories.length > 1 ? (
+                  <button
+                    className="story-picker-btn"
+                    onClick={() => setStoryOpen(o => !o)}
+                    aria-haspopup="listbox"
+                    aria-expanded={storyOpen}
+                  >
+                    <span>{renderRuby(book.title, lang === 'ja' && showFurigana)}</span>
+                    <span className="story-picker-chev" aria-hidden="true">▾</span>
+                  </button>
+                ) : (
+                  renderRuby(book.title, lang === 'ja' && showFurigana)
+                )}
+                {storyOpen && stories.length > 1 && (
+                  <ul className="story-list" role="listbox">
+                    {stories.map(s => (
+                      <li key={s.folder}>
+                        <button
+                          className={`story-list-item ${s.folder === storyFolder ? 'active' : ''}`}
+                          onClick={() => pickStory(s.folder)}
+                          role="option"
+                          aria-selected={s.folder === storyFolder}
+                        >
+                          {s.folder}
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </h1>
               <p className="book-author">{renderRuby(book.author, lang === 'ja' && showFurigana)}</p>
               {!isMother && (
                 <p className="method-note">
