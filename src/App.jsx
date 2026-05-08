@@ -141,7 +141,7 @@ export default function App() {
                   aria-haspopup="listbox"
                   aria-expanded={navOpen}
                 >
-                  Chapter {renderRuby(chapter.title, lang === 'ja' && showFurigana)}
+                  {renderRuby(chapter.title, lang === 'ja' && showFurigana)}
                   <span className="chapter-counter">
                     {chapterIdx + 1} / {totalChapters}
                   </span>
