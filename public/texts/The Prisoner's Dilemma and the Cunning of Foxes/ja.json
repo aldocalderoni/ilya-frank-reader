@@ -31,20 +31,20 @@
           { "t": " もし[知|し]っていれば、[食|た]べ[物|もの]を[乞|こ]うただろうに。", "g": "because if it had, it would have tried to ask for food." },
           { "t": " キツネがどれほど[空腹|くうふく]かを[伝|つた]えてくれれば、[男性|だんせい]は[喜|よろこ]んで[何|なに]か[分|わ]け[与|あた]えたはずだ。", "g": "The man would have gladly given him something if the fox had made known how hungry it was." },
           { "t": " だがキツネは[何|なに]も[求|もと]めなかった。", "g": "But the fox asked for nothing." },
-          { "t": " [暴力|ぼうりょく]か、せいぜい[偽善|ぎぜん]しか[方法|ほうほう]を[知|し]らなかったから、", "g": "It wanted to steal the meat the man had in a basket because it knew no other methods than violence or, at most, hypocrisy." },
-          { "t": "バスケットの[中|なか]の[肉|にく]を[盗|ぬす]もうとしたのだ。", "g": "" }
+          { "t": " [暴力|ぼうりょく]か、せいぜい[偽善|ぎぜん]しか[方法|ほうほう]を[知|し]らなかったから、", "g": "Because it knew no other methods than violence or, at most, hypocrisy," },
+          { "t": "バスケットの[中|なか]の[肉|にく]を[盗|ぬす]もうとしたのだ。", "g": "it tried to steal the meat the man had in his basket." }
         ],
         [
-          { "t": "もしキツネが[善意|ぜんい]をもって[話|はな]しかけ、", "g": "If the fox had started talking and asking for things in goodwill," },
-          { "t": "[物事|ものごと]を[頼|たの]んでいたら、", "g": "" },
+          { "t": "もしキツネが[善意|ぜんい]をもって[話|はな]しかけ、", "g": "If the fox had started talking in goodwill" },
+          { "t": "[物事|ものごと]を[頼|たの]んでいたら、", "g": "and asking for things," },
           { "t": "みんな[親切|しんせつ]に[食|た]べ[物|もの]を[分|わ]け[与|あた]えただろうか？", "g": "would everyone have acted kindly by sharing their food?" },
           { "t": " おそらくそうではなかっただろう。", "g": "Probably not." },
           { "t": " だからこそキツネになり、[口|くち]をきかなくなったのだろう。", "g": "That's likely why it had become a fox and stopped talking." },
           { "t": " キツネに[言|い]わせれば、[歯|は]をむき[出|だ]すほうが[会話|かいわ]よりも[効|き]くことが[多|おお]かったのだ。", "g": "In its opinion, baring teeth often worked better than a conversation." }
         ],
         [
-          { "t": "[男性|だんせい]は、[かつて][笑顔|えがお]だったかもしれない[何|なに]かで[歯|は]をむき[出|だ]し、", "g": "The man continued watching it roar, baring its teeth in something that might once have been a smile," },
-          { "t": "うなるキツネを[見|み]つづけ、", "g": "" },
+          { "t": "[男性|だんせい]は、かつて[笑顔|えがお]だったかもしれない[何|なに]かで[歯|は]をむき[出|だ]し、", "g": "Baring its teeth in something that might once have been a smile," },
+          { "t": "うなるキツネを[見|み]つづけ、", "g": "the man kept watching the roaring fox," },
           { "t": "お[茶|ちゃ]を[一口|ひとくち][飲|の]んでから[話|はな]しかけてみた。", "g": "so he tried to speak to it after taking a sip of tea:" },
           { "t": " 「[君|きみ]はずいぶん[変|か]わったね」と[彼|かれ]が[言|い]うと、", "g": "\"You've changed a lot,\" he said," },
           { "t": "キツネはうなるのをやめ、[彼|かれ]の[目|め]をまっすぐに[見|み]つめた。", "g": "and the fox stopped roaring, staring directly into his eyes." },
@@ -110,8 +110,8 @@
         ],
         [
           { "t": "キツネの[視線|しせん]に[再|ふたた]び[憎悪|ぞうお]を[見|み]た…", "g": "He saw hatred in its gaze again..." },
-          { "t": " しかし[一週間後|いっしゅうかんご]、[熊|くま]の[巣穴|すあな]の[近|ちか]くの[野原|のはら]でその[亡骸|なきがら]を[見|み]つけたとき、", "g": "but he would not see that feeling reflected in its eyes a week later when he found its corpse in the field near a bear's den." },
-          { "t": "もうその[目|め]に[同|おな]じ[感情|かんじょう]が[映|うつ]ることはなかった。", "g": "" },
+          { "t": " しかし[一週間後|いっしゅうかんご]、[熊|くま]の[巣穴|すあな]の[近|ちか]くの[野原|のはら]でその[亡骸|なきがら]を[見|み]つけたとき、", "g": "but a week later, when he found its corpse in the field near a bear's den," },
+          { "t": "もうその[目|め]に[同|おな]じ[感情|かんじょう]が[映|うつ]ることはなかった。", "g": "that feeling was no longer reflected in its eyes." },
           { "t": " [飢|う]え[死|じ]にしたのか、それとも[熊|くま]に[殺|ころ]されたのかは[確信|かくしん]が[持|も]てなかった。", "g": "He wasn't sure if it had died of hunger... or if the bear had killed it," },
           { "t": " どちらも[取引|とりひき]が[好|す]きで、[相手|あいて]より[先|さき]に[平気|へいき]で[破|やぶ]れると[信|しん]じていたからだ。", "g": "as they both liked deals and believed they could break them at will before the other." },
           { "t": " 「ルールは[破|やぶ]るためにある」と[双方|そうほう]が[思|おも]っていたが、おそらく[熊|くま]のほうが[強|つよ]くて[速|はや]かったのだろう。", "g": "\"Rules are meant to be broken,\" they both thought, but probably the bear had been stronger and faster." }
@@ -181,7 +181,7 @@
           { "t": " [囚人|しゅうじん]のジレンマって[聞|き]いたことあるかい？」", "g": "Have you ever heard about the prisoner's dilemma?\"" },
           { "t": " 「ええ、だからこそあなたを[信頼|しんらい]したいんです」", "g": "\"Yes, that's precisely why I want to trust you.\"" },
           { "t": " 「[囚人|しゅうじん]のジレンマのせいで[誰|だれ]も[信|しん]じられなくなったという[人|ひと]もいる」", "g": "\"Some say the prisoner's dilemma has made them distrust everyone.\"" },
-          { "t": " 「その[人|ひと]たちがもし[半分|はんぶん]しか[理解|りかい]していないのなら、そう[思|おも]うのも[無理|むり]はないわ」", "g": "\"If they understood only half of it, I understand why they think that.\"" },
+          { "t": " 「その[人|ひと]たちがもし[半分|はんぶん]しか[理解|りかい]していないのなら、そう[思|おも]うのも[無理|むり]はないでしょう」", "g": "\"If they understood only half of it, I understand why they think that.\"" },
           { "t": " キツネが[舌|した]を[出|だ]したまま[嬉|うれ]しそうにしているのを[見|み]て、", "g": "Upon seeing it so happy, still with its tongue hanging out," },
           { "t": "[彼|かれ]はキツネが[自分|じぶん]の[話|はなし]を[本当|ほんとう]に[理解|りかい]しているのかどうか[疑|うたが]い、ジレンマの[説明|せつめい]を[始|はじ]めた。", "g": "he doubted whether the fox truly understood what he was talking about and proceeded to explain the dilemma:" }
         ]
@@ -257,10 +257,10 @@
           { "t": "なかにはちょっとした[知恵|ちえ]を[持|も]ち[合|あ]わせているものもいるのだ。", "g": "some had a bit of wisdom too." }
         ],
         [
-          { "t": "「ああ、もし[僕|ぼく]に[頭脳|ずのう]があったなら、ああ、もし[僕|ぼく]に[頭脳|ずのう]があったなら", "g": "\"Oh, and if I had a brain, oh, and if I had a brain" },
-          { "t": " [僕|ぼく]は[石|いし]のように[冷|つめ]たく、そして[愚者|ぐしゃ]のように[富|と]んだことだろう", "g": "I'd be cold as a stone and rich as the fool" },
-          { "t": " あの[善良|ぜんりょう]な[心|こころ]をことごとく[遠|とお]ざけた[愚者|ぐしゃ]のように」", "g": "That turned all those good hearts away\"" },
-          { "t": " ――チェリー・ゴースト「ピープル・ヘルプ・ザ・ピープル」", "g": "- Cherry Ghost - People Help the People" }
+          { "t": "\"Oh, and if I had a brain, oh, and if I had a brain I'd be cold as a stone and rich as the fool that turned all those good hearts away\"" }
+        ],
+        [ 
+          { "t": "-Cherry Ghost - People Help the People-" }
         ]
       ]
     }
